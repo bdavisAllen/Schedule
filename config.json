@@ -1,0 +1,16 @@
+{
+  "private_folder": "rams-1f7917c5f7",
+  "timezone": "America/Chicago",
+  "exclude_if_contains": [
+    "Rental"
+  ],
+  "default_hours": 2,
+  "long_event_hours": {
+    "Golf": 6,
+    "Track and Field": 5,
+    "Tennis": 5,
+    "Tournament": 4,
+    "Tourney": 6
+  },
+  "calendar_name": "Allen Academy Rams Athletics"
+}
