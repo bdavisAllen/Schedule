@@ -35,7 +35,9 @@ ROW_JS = """
 async def scrape():
     async with async_playwright() as p:
         browser = await p.chromium.launch()
-        page = await browser.new_page()
+        # TeamSnap shows times in the viewer's time zone, so view it as a Bryan, TX visitor would.
+        context = await browser.new_context(timezone_id="America/Chicago", locale="en-US")
+        page = await context.new_page()
         await page.goto(SCHEDULE_URL, wait_until="networkidle", timeout=90000)
         await page.wait_for_selector(".Panel-row--withCells[role=row]", timeout=60000)
 
@@ -63,6 +65,7 @@ async def scrape():
                     break
         await browser.close()
 
+    rows = [r for r in rows if r["when"]]  # drop blank spacer rows
     if expected is not None and len(rows) != expected:
         print(f"WARNING: page says {expected} entries, collected {len(rows)}", file=sys.stderr)
     if not rows:
