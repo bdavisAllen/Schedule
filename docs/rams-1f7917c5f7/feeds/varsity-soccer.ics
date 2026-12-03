@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Allen Academy Athletics//Rams Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Academy Varsity Soccer
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:517ec3c687e59977a6ab@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261204T003000
+DTEND;TZID=America/Chicago:20261204T023000
+SUMMARY:Varsity Soccer vs. Cypress Christian
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e90b33352836ab3a8936@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261207T220000
+DTEND;TZID=America/Chicago:20261208T000000
+SUMMARY:Varsity Soccer @ Providence Classical School
+LOCATION:Providence Classical School
+DESCRIPTION:Varsity Soccer\nAway\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9f4f8779b5b1f1a9ec92@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. St. Joseph (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:82a06c6fe27c8bab365b@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. Northland Christian (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7047e3a0ac794be8c70b@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. Conroe Covenant (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dbcc3478a4511c25a296@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. Cathedral (JV) (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf00810dcd4030d4ce4@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. Brazos Christian (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:062901138672eecad146@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270120T213000
+DTEND;TZID=America/Chicago:20270120T233000
+SUMMARY:Varsity Soccer: Mini Rams Soccer Camp
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e240f45cbdc54acca08a@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer vs. Providence Classical School (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Varsity Soccer\nHome\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1a2ba03da5dcde257f12@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer @ St. Joseph (Time TBA)
+LOCATION:St. Joseph Catholic School Athletic Complex
+DESCRIPTION:Varsity Soccer\nAway\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:865b3e145148f51cbdd5@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer @ St. Francis Episcopal (Time TBA)
+LOCATION:TBD
+DESCRIPTION:Varsity Soccer\nAway\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:544605cc27e4b4fdfdf8@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270202T010000
+DTEND;TZID=America/Chicago:20270202T030000
+SUMMARY:Varsity Soccer @ Northland Christian
+LOCATION:Northland Christian School
+DESCRIPTION:Varsity Soccer\nAway\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:964d4944634a59678f9b@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270205T010000
+DTEND;TZID=America/Chicago:20270205T030000
+SUMMARY:Varsity Soccer @ Conroe Covenant
+LOCATION:Conroe Covenant Christian-Conroe
+DESCRIPTION:Varsity Soccer\nAway\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:88fb27654d4562205202@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270208T180000
+DTEND;TZID=America/Chicago:20270208T200000
+SUMMARY:Varsity Soccer @ Cathedral (JV)
+LOCATION:TBD
+DESCRIPTION:Varsity Soccer\nAway\nLatest schedule: https://allenacademy.t
+ eamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b11ae1297b30c8770f0@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Soccer @ Brazos Christian (Time TBA)
+LOCATION:Brazos Christian School
+DESCRIPTION:Varsity Soccer\nAway\nTime to be announced\nLatest schedule: 
+ https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

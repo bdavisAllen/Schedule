@@ -1,0 +1,360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Allen Academy Athletics//Rams Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Academy Varsity Boys BBall
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:32a100dbd0ada600dd92@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261205T010000
+DTEND;TZID=America/Chicago:20261205T030000
+SUMMARY:Varsity Boys BBall vs. Second Baptist UM Memorial
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8f87ea24463f32caa44b@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261210T060000
+DTEND;TZID=America/Chicago:20261210T100000
+SUMMARY:Varsity Boys BBall: Snook Tournament
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8a0a34587bd74c5911c5@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261210T180000
+DTEND;TZID=America/Chicago:20261210T200000
+SUMMARY:Varsity Boys BBall @ Snook Blue Jays
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:28be1fc05f217a20c46c@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261210T214500
+DTEND;TZID=America/Chicago:20261210T234500
+SUMMARY:Varsity Boys BBall @ Dime Box
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5920caca8138fdbbe107@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261211T060000
+DTEND;TZID=America/Chicago:20261211T100000
+SUMMARY:Varsity Boys BBall: Snook Tournament
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:383a63fe53d9843a3452@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261211T191500
+DTEND;TZID=America/Chicago:20261211T211500
+SUMMARY:Varsity Boys BBall @ Giddings
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3a64b2e134f0e66a999d@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261212T060000
+DTEND;TZID=America/Chicago:20261212T100000
+SUMMARY:Varsity Boys BBall: Snook Tournament
+LOCATION:Snook High School
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:66da7552189bf7361cf8@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Boys BBall @ Summit Christian Academy-Cedar Park (Time TB
+ A)
+LOCATION:Summit Christian Academy
+DESCRIPTION:Varsity Boys BBall\nAway\nTime to be announced\nLatest schedu
+ le: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c63800a7822b51c4319d@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261219T013000
+DTEND;TZID=America/Chicago:20261219T033000
+SUMMARY:Varsity Boys BBall @ Summit Christian Academy-Cedar Park
+LOCATION:Summit Christian Academy
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c2bc838dee16acc0e88a@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Boys BBall vs. Still Creek Academy (Time TBA)
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nTime to be announced\nLatest schedu
+ le: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:52047ee76b200fa44443@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270113T013000
+DTEND;TZID=America/Chicago:20270113T033000
+SUMMARY:Varsity Boys BBall vs. Concordia High School - Pflugerville
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ffe7c55811f3253141@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Boys BBall vs. Summit Christian Academy-Cedar Park (Time 
+ TBA)
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nTime to be announced\nLatest schedu
+ le: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:511e16782a67072681e7@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270116T013000
+DTEND;TZID=America/Chicago:20270116T033000
+SUMMARY:Varsity Boys BBall vs. Summit Christian Academy-Cedar Park
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b7af959390ff7872efa7@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270122T230000
+DTEND;TZID=America/Chicago:20270123T010000
+SUMMARY:Varsity Boys BBall vs. Bishop Reicher Catholic-Waco
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:63bf3e2c4a8fae562dc4@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270123T013000
+DTEND;TZID=America/Chicago:20270123T033000
+SUMMARY:Varsity Boys BBall @ Bishop Reicher Catholic-Waco
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fe6edbf9a68d85759d@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270126T230000
+DTEND;TZID=America/Chicago:20270127T010000
+SUMMARY:Varsity Boys BBall vs. St. Joseph
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e090faa33fc964ae0076@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270127T013000
+DTEND;TZID=America/Chicago:20270127T033000
+SUMMARY:Varsity Boys BBall vs. St. Joseph
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:14b99dfcb5f1887028f2@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270128T213000
+DTEND;TZID=America/Chicago:20270128T233000
+SUMMARY:Varsity Boys BBall: Mini Rams Basketball Camp
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0b09c72181caad15a089@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Boys BBall vs. KOR (Time TBA)
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nTime to be announced\nLatest schedu
+ le: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:babd89c9b6f761280588@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270130T013000
+DTEND;TZID=America/Chicago:20270130T033000
+SUMMARY:Varsity Boys BBall vs. KOR
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5eddf44ccb243b3fd870@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270202T230000
+DTEND;TZID=America/Chicago:20270203T010000
+SUMMARY:Varsity Boys BBall @ Bishop Reicher Catholic-Waco
+LOCATION:TBD
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5a27066aea6f8d45447b@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270203T013000
+DTEND;TZID=America/Chicago:20270203T033000
+SUMMARY:Varsity Boys BBall @ Bishop Reicher Catholic-Waco
+LOCATION:TBD
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e8793a597b830f999963@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270205T230000
+DTEND;TZID=America/Chicago:20270206T010000
+SUMMARY:Varsity Boys BBall @ St. Joseph
+LOCATION:TBD
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:584545b70c79a618534e@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270206T013000
+DTEND;TZID=America/Chicago:20270206T033000
+SUMMARY:Varsity Boys BBall @ St. Joseph
+LOCATION:TBD
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f9323138c7b1daaebd@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Boys BBall @ Concordia High School - Pflugerville (Time T
+ BA)
+LOCATION:Zion Lutheran Church
+DESCRIPTION:Varsity Boys BBall\nAway\nTime to be announced\nLatest schedu
+ le: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

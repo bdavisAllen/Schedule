@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Allen Academy Athletics//Rams Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Academy Middle School Girls BBall
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:725d50381842527499e0@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261204T223000
+DTEND;TZID=America/Chicago:20261205T003000
+SUMMARY:Middle School Girls BBall vs. Second Baptist UM Memorial
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Girls BBall\nHome\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:abbf34c091570849413e@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270108T220000
+DTEND;TZID=America/Chicago:20270109T000000
+SUMMARY:Middle School Girls BBall vs. Brazos Christian
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Girls BBall\nHome\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aa74b175adadcbcd9d85@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270108T230000
+DTEND;TZID=America/Chicago:20270109T010000
+SUMMARY:Middle School Girls BBall vs. Brazos Christian
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Girls BBall\nHome\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6fee5822638f42fc32a4@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270109T180000
+DTEND;TZID=America/Chicago:20270109T220000
+SUMMARY:Middle School Girls BBall: Richards Tournament
+LOCATION:Richards Independent School DIstrict
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:baa216ba53f1d163700a@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270114T220000
+DTEND;TZID=America/Chicago:20270115T000000
+SUMMARY:Middle School Girls BBall @ St. Joseph
+LOCATION:St. Joseph Catholic Secondary School
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ac1b3d3a34b9b4de9c@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270114T230000
+DTEND;TZID=America/Chicago:20270115T010000
+SUMMARY:Middle School Girls BBall @ St. Joseph
+LOCATION:St. Joseph Catholic Secondary School
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8207feac237623158874@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270119T220000
+DTEND;TZID=America/Chicago:20270120T000000
+SUMMARY:Middle School Girls BBall vs. Cornerstone
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Girls BBall\nHome\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:72ce5a345a0124cb2f49@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270119T230000
+DTEND;TZID=America/Chicago:20270120T010000
+SUMMARY:Middle School Girls BBall vs. Cornerstone
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Girls BBall\nHome\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:792f3a0ade8e89615b78@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270129T233000
+DTEND;TZID=America/Chicago:20270130T013000
+SUMMARY:Middle School Girls BBall @ Cornerstone
+LOCATION:Neal Center
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8b78120a9e58e23d4f24@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270130T003000
+DTEND;TZID=America/Chicago:20270130T023000
+SUMMARY:Middle School Girls BBall @ Cornerstone
+LOCATION:Neal Center
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9f6f8f9b56ab43b32b82@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270204T180000
+DTEND;TZID=America/Chicago:20270204T220000
+SUMMARY:Middle School Girls BBall: District Tournament
+LOCATION:St. Joseph Catholic Secondary School
+DESCRIPTION:Middle School Girls BBall\nAway\nLatest schedule: https://all
+ enacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,902 @@
+{
+  "scraped_at": "2026-12-03T22:17:38+00:00",
+  "expected": 123,
+  "rows": [
+    {
+      "home": "",
+      "away": "",
+      "when": "",
+      "location": "",
+      "location_href": ""
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Waco Vanguard",
+      "when": "THUR 12/3/2026 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Cypress Christian",
+      "when": "FRI 12/4/2026 12:30 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Girls BBall",
+      "away": "Second Baptist UM Memorial",
+      "when": "FRI 12/4/2026 10:30 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Second Baptist UM Memorial",
+      "when": "FRI 12/4/2026 11:30 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Second Baptist UM Memorial",
+      "when": "SAT 12/5/2026 1:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Providence Classical School",
+      "away": "Varsity Soccer",
+      "when": "MON 12/7/2026 10:00 PM",
+      "location": "Providence Classical School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511868"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Bishop Reicher",
+      "when": "MON 12/7/2026 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Snook Tournament",
+      "away": "Varsity Boys BBall",
+      "when": "THUR 12/10/2026 6:00 AM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Snook Blue Jays",
+      "away": "Varsity Boys BBall",
+      "when": "THUR 12/10/2026 6:00 PM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Dime Box",
+      "away": "Varsity Boys BBall",
+      "when": "THUR 12/10/2026 9:45 PM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "St. Joseph",
+      "when": "THUR 12/10/2026 10:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "St. Joseph",
+      "when": "FRI 12/11/2026 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Snook Tournament",
+      "away": "Varsity Boys BBall",
+      "when": "FRI 12/11/2026 6:00 AM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Giddings",
+      "away": "Varsity Boys BBall",
+      "when": "FRI 12/11/2026 7:15 PM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "KOR",
+      "when": "FRI 12/11/2026 10:00 PM",
+      "location": "Legends Event Center",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511973"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "KOR",
+      "when": "FRI 12/11/2026 11:00 PM",
+      "location": "Legends Event Center",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511973"
+    },
+    {
+      "home": "Parents night out",
+      "away": "- Rentals",
+      "when": "FRI 12/11/2026 11:00 PM",
+      "location": "Allen Academy - PAV",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511964"
+    },
+    {
+      "home": "Snook Tournament",
+      "away": "Varsity Boys BBall",
+      "when": "SAT 12/12/2026 6:00 AM",
+      "location": "Snook High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
+    },
+    {
+      "home": "Summit Christian Academy-Cedar Park",
+      "away": "Varsity Boys BBall",
+      "when": "SAT 12/19/2026 12:00 AM",
+      "location": "Summit Christian Academy",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511908"
+    },
+    {
+      "home": "Summit Christian Academy-Cedar Park",
+      "away": "Varsity Boys BBall",
+      "when": "SAT 12/19/2026 1:30 AM",
+      "location": "Summit Christian Academy",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511908"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Oakwell Academy",
+      "when": "THUR 1/7/2027 10:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Oakwell Academy",
+      "when": "THUR 1/7/2027 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Northland Christian",
+      "when": "FRI 1/8/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Brazos Christian",
+      "away": "Middle School Boys BBall",
+      "when": "FRI 1/8/2027 6:00 PM",
+      "location": "Brazos Christian School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511702"
+    },
+    {
+      "home": "Brazos Christian",
+      "away": "Middle School Boys BBall",
+      "when": "FRI 1/8/2027 6:00 PM",
+      "location": "Brazos Christian School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511702"
+    },
+    {
+      "home": "",
+      "away": "",
+      "when": "",
+      "location": "",
+      "location_href": ""
+    },
+    {
+      "home": "Middle School Girls BBall",
+      "away": "Brazos Christian",
+      "when": "FRI 1/8/2027 10:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Girls BBall",
+      "away": "Brazos Christian",
+      "when": "FRI 1/8/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Richards Tournament",
+      "away": "Middle School Girls BBall",
+      "when": "SAT 1/9/2027 6:00 PM",
+      "location": "Richards Independent School DIstrict",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511873"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "HCYA",
+      "when": "MON 1/11/2027 10:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "HCYA",
+      "when": "MON 1/11/2027 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Conroe Covenant",
+      "when": "TUES 1/12/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Still Creek Academy",
+      "when": "WED 1/13/2027 12:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Concordia High School - Pflugerville",
+      "when": "WED 1/13/2027 1:30 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "St. Joseph",
+      "when": "THUR 1/14/2027 10:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Middle School Girls BBall",
+      "when": "THUR 1/14/2027 10:00 PM",
+      "location": "St. Joseph Catholic Secondary School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511900"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "St. Joseph",
+      "when": "THUR 1/14/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Middle School Girls BBall",
+      "when": "THUR 1/14/2027 11:00 PM",
+      "location": "St. Joseph Catholic Secondary School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511900"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Cathedral (JV)",
+      "when": "FRI 1/15/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Summit Christian Academy-Cedar Park",
+      "when": "SAT 1/16/2027 12:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Summit Christian Academy-Cedar Park",
+      "when": "SAT 1/16/2027 1:30 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Aggie Cup",
+      "away": "Golf",
+      "when": "SAT 1/16/2027 2:00 PM",
+      "location": "Miramont Country Club",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511848"
+    },
+    {
+      "home": "Middle School Girls BBall",
+      "away": "Cornerstone",
+      "when": "TUES 1/19/2027 10:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Girls BBall",
+      "away": "Cornerstone",
+      "when": "TUES 1/19/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Brazos Christian",
+      "when": "WED 1/20/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Cornerstone",
+      "when": "WED 1/20/2027 12:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Cornerstone",
+      "away": "Middle School Boys BBall",
+      "when": "WED 1/20/2027 1:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Mini Rams Soccer Camp",
+      "when": "WED 1/20/2027 9:30 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Oakwell Academy",
+      "when": "THUR 1/21/2027 10:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Oakwell Academy",
+      "when": "THUR 1/21/2027 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Soccer",
+      "away": "Providence Classical School",
+      "when": "FRI 1/22/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "",
+      "away": "",
+      "when": "",
+      "location": "",
+      "location_href": ""
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Bishop Reicher Catholic-Waco",
+      "when": "FRI 1/22/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Bishop Reicher Catholic-Waco",
+      "away": "Varsity Boys BBall",
+      "when": "SAT 1/23/2027 1:30 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Middle School Soccer",
+      "when": "MON 1/25/2027 10:00 PM",
+      "location": "St. Joseph Catholic School Athletic Complex",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511899"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Varsity Soccer",
+      "when": "TUES 1/26/2027 12:00 AM",
+      "location": "St. Joseph Catholic School Athletic Complex",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511899"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "St. Joseph",
+      "when": "TUES 1/26/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "St. Joseph",
+      "when": "WED 1/27/2027 1:30 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Varsity Girls BBall",
+      "away": "Mini Rams Basketball Camp",
+      "when": "WED 1/27/2027 9:30 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Waco Valor",
+      "away": "Middle School Soccer",
+      "when": "WED 1/27/2027 11:30 PM",
+      "location": "Heart of Texas Soccer Association",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=78864785"
+    },
+    {
+      "home": "Waco Valor",
+      "away": "Middle School Soccer",
+      "when": "THUR 1/28/2027 12:30 AM",
+      "location": "Heart of Texas Soccer Association",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=78864785"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "Mini Rams Basketball Camp",
+      "when": "THUR 1/28/2027 9:30 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "St. Francis Episcopal",
+      "away": "Varsity Soccer",
+      "when": "FRI 1/29/2027 12:00 AM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Cornerstone",
+      "when": "FRI 1/29/2027 10:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Cornerstone",
+      "when": "FRI 1/29/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Cornerstone",
+      "away": "Middle School Girls BBall",
+      "when": "FRI 1/29/2027 11:30 PM",
+      "location": "Neal Center",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79952387"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "KOR",
+      "when": "SAT 1/30/2027 12:00 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Cornerstone",
+      "away": "Middle School Girls BBall",
+      "when": "SAT 1/30/2027 12:30 AM",
+      "location": "Neal Center",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79952387"
+    },
+    {
+      "home": "Varsity Boys BBall",
+      "away": "KOR",
+      "when": "SAT 1/30/2027 1:30 AM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Northland Christian",
+      "away": "Varsity Soccer",
+      "when": "TUES 2/2/2027 1:00 AM",
+      "location": "Northland Christian School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511857"
+    },
+    {
+      "home": "KOR",
+      "away": "Middle School Boys BBall",
+      "when": "TUES 2/2/2027 10:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "KOR",
+      "away": "Middle School Boys BBall",
+      "when": "TUES 2/2/2027 11:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Bishop Reicher Catholic-Waco",
+      "away": "Varsity Boys BBall",
+      "when": "TUES 2/2/2027 11:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Bishop Reicher Catholic-Waco",
+      "away": "Varsity Boys BBall",
+      "when": "WED 2/3/2027 1:30 AM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "District Tournament",
+      "away": "Middle School Girls BBall",
+      "when": "THUR 2/4/2027 6:00 PM",
+      "location": "St. Joseph Catholic Secondary School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511900"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "District Tournament",
+      "when": "THUR 2/4/2027 6:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Conroe Covenant",
+      "away": "Varsity Soccer",
+      "when": "FRI 2/5/2027 1:00 AM",
+      "location": "Conroe Covenant Christian-Conroe",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511977"
+    },
+    {
+      "home": "",
+      "away": "",
+      "when": "",
+      "location": "",
+      "location_href": ""
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Varsity Boys BBall",
+      "when": "FRI 2/5/2027 11:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Texas Wind",
+      "away": "Middle School Soccer",
+      "when": "FRI 2/5/2027 11:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Texas Wind",
+      "away": "Middle School Soccer",
+      "when": "SAT 2/6/2027 12:30 AM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Varsity Boys BBall",
+      "when": "SAT 2/6/2027 1:30 AM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Pageant Rental",
+      "away": "- Rentals",
+      "when": "SUN 2/7/2027 2:00 PM",
+      "location": "Allen Academy-WAC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511986"
+    },
+    {
+      "home": "Cathedral (JV)",
+      "away": "Varsity Soccer",
+      "when": "MON 2/8/2027 6:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Waco Valor",
+      "away": "Middle School Soccer",
+      "when": "MON 2/8/2027 11:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Middle School Soccer",
+      "away": "Waco Valor",
+      "when": "TUES 2/9/2027 12:00 AM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Concordia High School - Pflugerville",
+      "away": "Varsity Boys BBall",
+      "when": "WED 2/10/2027 12:00 AM",
+      "location": "Zion Lutheran Church",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79829329"
+    },
+    {
+      "home": "Bishop Reicher",
+      "away": "Middle School Soccer",
+      "when": "THUR 2/11/2027 11:15 PM",
+      "location": "Bishop Reicher High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511989"
+    },
+    {
+      "home": "Brazos Christian",
+      "away": "Varsity Soccer",
+      "when": "FRI 2/12/2027 12:00 AM",
+      "location": "Brazos Christian School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511702"
+    },
+    {
+      "home": "Brazos Christian",
+      "away": "Varsity Baseball",
+      "when": "WED 2/17/2027 12:00 AM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Bellville Faith Academy",
+      "when": "SAT 2/20/2027 12:00 AM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "Kinkaid Tourney",
+      "away": "Golf",
+      "when": "TUES 2/23/2027 2:00 PM",
+      "location": "BlackHorse Golf Club",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511694"
+    },
+    {
+      "home": "Somerville",
+      "away": "Varsity Baseball",
+      "when": "TUES 2/23/2027 TBD",
+      "location": "Somerville High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79493776"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Somerville",
+      "when": "SAT 2/27/2027 12:00 AM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "Somerville ISD",
+      "away": "MS Track and Field",
+      "when": "MON 3/1/2027 6:00 PM",
+      "location": "Somerville High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511893"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Second Baptist UM Memorial",
+      "when": "TUES 3/2/2027 10:00 PM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    },
+    {
+      "home": "Missouri City Rec & Tennis",
+      "away": "Varsity Tennis",
+      "when": "THUR 3/4/2027 2:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Somerville ISD",
+      "away": "HS Track and Field",
+      "when": "THUR 3/4/2027 6:00 PM",
+      "location": "Somerville High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511893"
+    },
+    {
+      "home": "North Zulch",
+      "away": "Varsity Baseball",
+      "when": "TUES 3/9/2027 12:00 AM",
+      "location": "North Zulch Independent School District",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79493862"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "New Braunfels Christian Academy",
+      "when": "THUR 3/11/2027 TBD",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "New Braunfels Christian Academy",
+      "away": "Varsity Baseball",
+      "when": "FRI 3/12/2027 TBD",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "St Joseph's",
+      "when": "TUES 3/23/2027 5:00 AM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    },
+    {
+      "home": "TAPPS District 3 Tourney",
+      "away": "Golf",
+      "when": "TUES 3/23/2027 1:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "",
+      "away": "",
+      "when": "",
+      "location": "",
+      "location_href": ""
+    },
+    {
+      "home": "Missouri City Rec & Tennis",
+      "away": "Varsity Tennis",
+      "when": "THUR 3/25/2027 1:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "St Joseph's",
+      "away": "Varsity Baseball",
+      "when": "FRI 3/26/2027 5:00 AM",
+      "location": "St. Joseph Catholic School Athletic Complex",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511899"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Hill Country Christian School - San Marcos",
+      "when": "TUES 3/30/2027 5:00 AM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    },
+    {
+      "home": "Middle School Baseball",
+      "away": "St. Joseph",
+      "when": "TUES 3/30/2027 9:00 PM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "Navasota Rattler Invitational",
+      "away": "Varsity Tennis",
+      "when": "THUR 4/1/2027 1:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "MS Track and Field",
+      "away": "MS Allen Academy Track Meet",
+      "when": "THUR 4/1/2027 8:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Hill Country Christian School - San Marcos",
+      "away": "Varsity Baseball",
+      "when": "FRI 4/2/2027 5:00 AM",
+      "location": "Hill Country Christian School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511799"
+    },
+    {
+      "home": "HS Track and Field",
+      "away": "Allen Academy Ram Relays",
+      "when": "SAT 4/3/2027 3:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Concordia High School-Pflugerville",
+      "away": "Varsity Baseball",
+      "when": "TUES 4/6/2027 5:00 AM",
+      "location": "Concordia Pflugerville Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=79493954"
+    },
+    {
+      "home": "TAPPS South Regional Tourney",
+      "away": "Golf",
+      "when": "TUES 4/6/2027 1:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "HS Track and Field",
+      "away": "Battle of the Brazos",
+      "when": "THUR 4/8/2027 8:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Concordia High School-Pflugerville",
+      "when": "FRI 4/9/2027 5:00 AM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "MS Track and Field",
+      "away": "MS Allen Academy Track Meet",
+      "when": "FRI 4/9/2027 8:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "HS Track and Field",
+      "away": "District Track Meet",
+      "when": "MON 4/12/2027 3:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "St. Joseph",
+      "away": "Middle School Baseball",
+      "when": "MON 4/12/2027 9:00 PM",
+      "location": "St. Joseph Catholic School Athletic Complex",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511899"
+    },
+    {
+      "home": "Varsity Baseball",
+      "away": "Bishop Reicher Catholic-Waco",
+      "when": "TUES 4/13/2027 5:00 AM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    },
+    {
+      "home": "MS Track and Field",
+      "away": "MS Allen Academy Track Meet",
+      "when": "THUR 4/15/2027 8:00 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Bishop Reicher Catholic-Waco",
+      "away": "Varsity Baseball",
+      "when": "FRI 4/16/2027 5:00 AM",
+      "location": "Bishop Reicher High School",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511989"
+    },
+    {
+      "home": "TAPPS State Tourney",
+      "away": "Golf",
+      "when": "MON 4/19/2027 1:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Brazos Christian",
+      "away": "Middle School Baseball",
+      "when": "MON 4/19/2027 5:00 PM",
+      "location": "Travis Major Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
+    },
+    {
+      "home": "TAPPS State Tourney",
+      "away": "Golf",
+      "when": "TUES 4/20/2027 1:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Waco Valor",
+      "away": "Middle School Baseball",
+      "when": "THUR 4/22/2027 9:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
+      "home": "Middle School Baseball",
+      "away": "Waco Valor",
+      "when": "THUR 4/29/2027 9:00 PM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    }
+  ]
+}

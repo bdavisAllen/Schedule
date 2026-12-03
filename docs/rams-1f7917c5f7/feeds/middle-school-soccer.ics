@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Allen Academy Athletics//Rams Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Academy Middle School Soccer
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:553f8c4f57d10b418511@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261203T230000
+DTEND;TZID=America/Chicago:20261204T010000
+SUMMARY:Middle School Soccer vs. Waco Vanguard
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9867fd252302276784fe@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261207T230000
+DTEND;TZID=America/Chicago:20261208T010000
+SUMMARY:Middle School Soccer vs. Bishop Reicher
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5498a5c061b81bf652dc@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261210T220000
+DTEND;TZID=America/Chicago:20261211T000000
+SUMMARY:Middle School Soccer vs. St. Joseph
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6985dcdc0136a555dc68@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270107T220000
+DTEND;TZID=America/Chicago:20270108T000000
+SUMMARY:Middle School Soccer vs. Oakwell Academy
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:13966061b9c58756feca@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270107T230000
+DTEND;TZID=America/Chicago:20270108T010000
+SUMMARY:Middle School Soccer vs. Oakwell Academy
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9cde9b98cbe93775b762@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270111T220000
+DTEND;TZID=America/Chicago:20270112T000000
+SUMMARY:Middle School Soccer vs. HCYA
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2652868af6aade653a9e@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270111T230000
+DTEND;TZID=America/Chicago:20270112T010000
+SUMMARY:Middle School Soccer vs. HCYA
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:17dcae4dbe98210f0e8f@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270121T220000
+DTEND;TZID=America/Chicago:20270122T000000
+SUMMARY:Middle School Soccer vs. Oakwell Academy
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5b3bb01ac7550c3efe5c@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270121T230000
+DTEND;TZID=America/Chicago:20270122T010000
+SUMMARY:Middle School Soccer vs. Oakwell Academy
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9b6df65fc3efcfcf0e5e@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270125T220000
+DTEND;TZID=America/Chicago:20270126T000000
+SUMMARY:Middle School Soccer @ St. Joseph
+LOCATION:St. Joseph Catholic School Athletic Complex
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d8d8cb8b2259a7ee27e0@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270127T233000
+DTEND;TZID=America/Chicago:20270128T013000
+SUMMARY:Middle School Soccer @ Waco Valor
+LOCATION:Heart of Texas Soccer Association
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f27ce6abb5b5877830d2@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270128T003000
+DTEND;TZID=America/Chicago:20270128T023000
+SUMMARY:Middle School Soccer @ Waco Valor
+LOCATION:Heart of Texas Soccer Association
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1ebc3fe127e9d66e2f6e@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270205T230000
+DTEND;TZID=America/Chicago:20270206T010000
+SUMMARY:Middle School Soccer @ Texas Wind
+LOCATION:TBD
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8c285471091605c1c471@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270206T003000
+DTEND;TZID=America/Chicago:20270206T023000
+SUMMARY:Middle School Soccer @ Texas Wind
+LOCATION:TBD
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2382b4eab03fb8b8c1ca@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270208T230000
+DTEND;TZID=America/Chicago:20270209T010000
+SUMMARY:Middle School Soccer @ Waco Valor
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e466914c098766d5c855@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:Middle School Soccer vs. Waco Valor (Time TBA)
+LOCATION:Allen Academy-Baker Field
+DESCRIPTION:Middle School Soccer\nHome\nTime to be announced\nLatest sche
+ dule: https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:98fb43ad97376b994293@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270211T231500
+DTEND;TZID=America/Chicago:20270212T011500
+SUMMARY:Middle School Soccer @ Bishop Reicher
+LOCATION:Bishop Reicher High School
+DESCRIPTION:Middle School Soccer\nAway\nLatest schedule: https://allenaca
+ demy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

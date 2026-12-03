@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Allen Academy Athletics//Rams Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Academy Varsity Baseball
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cda1bc3f7efb701bc97f@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball @ Brazos Christian (Time TBA)
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:630e8e858578d8ae9415@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball vs. Bellville Faith Academy (Time TBA)
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nHome\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:991b2e5ad4a901918c1d@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball @ Somerville (Time TBA)
+LOCATION:Somerville High School
+DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:60d73942d1b3ec7bea0c@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball vs. Somerville (Time TBA)
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nHome\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb66315d6fc6db75df1@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270302T220000
+DTEND;TZID=America/Chicago:20270303T000000
+SUMMARY:Varsity Baseball vs. Second Baptist UM Memorial
+LOCATION:Allen Academy-Baseball Field
+DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:482575370c1fa662f9c7@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball @ North Zulch (Time TBA)
+LOCATION:North Zulch Independent School District
+DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9a854e4bd7c263e6f1f4@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball vs. New Braunfels Christian Academy (Time TBA)
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nHome\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7f1e17a93f2da4c3b5d0@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+TRANSP:TRANSPARENT
+SUMMARY:Varsity Baseball @ New Braunfels Christian Academy (Time TBA)
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
+ : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a5a41ffce4935a6b6df4@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270323T050000
+DTEND;TZID=America/Chicago:20270323T070000
+SUMMARY:Varsity Baseball vs. St Joseph's
+LOCATION:Allen Academy-Baseball Field
+DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7758c47a482d66b832db@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270326T050000
+DTEND;TZID=America/Chicago:20270326T070000
+SUMMARY:Varsity Baseball @ St Joseph's
+LOCATION:St. Joseph Catholic School Athletic Complex
+DESCRIPTION:Varsity Baseball\nAway\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:82c0d237c475e494c910@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270330T050000
+DTEND;TZID=America/Chicago:20270330T070000
+SUMMARY:Varsity Baseball vs. Hill Country Christian School - San Marcos
+LOCATION:Allen Academy-Baseball Field
+DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fe44035daf45db28b9b5@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270402T050000
+DTEND;TZID=America/Chicago:20270402T070000
+SUMMARY:Varsity Baseball @ Hill Country Christian School - San Marcos
+LOCATION:Hill Country Christian School
+DESCRIPTION:Varsity Baseball\nAway\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d7b18859275878c7a0d2@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270406T050000
+DTEND;TZID=America/Chicago:20270406T070000
+SUMMARY:Varsity Baseball @ Concordia High School-Pflugerville
+LOCATION:Concordia Pflugerville Baseball Field
+DESCRIPTION:Varsity Baseball\nAway\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:573876680f6ab92f4ba3@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270409T050000
+DTEND;TZID=America/Chicago:20270409T070000
+SUMMARY:Varsity Baseball vs. Concordia High School-Pflugerville
+LOCATION:Travis Major Field
+DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7a885a7a699b1228f923@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270413T050000
+DTEND;TZID=America/Chicago:20270413T070000
+SUMMARY:Varsity Baseball vs. Bishop Reicher Catholic-Waco
+LOCATION:Allen Academy-Baseball Field
+DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfc9931d389024f42675@allenacademy-rams
+DTSTAMP:20261203T221738Z
+LAST-MODIFIED:20261203T221738Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270416T050000
+DTEND;TZID=America/Chicago:20270416T070000
+SUMMARY:Varsity Baseball @ Bishop Reicher Catholic-Waco
+LOCATION:Bishop Reicher High School
+DESCRIPTION:Varsity Baseball\nAway\nLatest schedule: https://allenacademy
+ .teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rams Athletics Schedule | Allen Academy</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0c2340; --navy-2:#16335a; --navy-soft:#e8edf4;
+    --gold:#c5a46d; --gold-soft:#f6efe2; --gold-ink:#8a6a32;
+    --white:#ffffff; --ink:#0c2340; --muted:#5b6b80; --line:#dde3ec;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:#f7f8fb;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+  header{background:var(--navy);color:var(--white);border-bottom:4px solid var(--gold)}
+  header .wrap{display:flex;align-items:center;gap:16px;padding:22px 18px}
+  header img{width:58px;height:auto;flex:none}
+  header h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(1.45rem,4vw,2rem);margin:0;line-height:1.1}
+  header p{margin:4px 0 0;color:#cbd5e3;font-size:.82rem;letter-spacing:.02em}
+  header .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:700;margin:0 0 4px}
+
+  .subscribe{background:var(--white);border:1px solid var(--line);border-radius:14px;margin:20px 0 14px;padding:16px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .subscribe h2{font-family:"Playfair Display",Georgia,serif;font-size:1.15rem;margin:0}
+  .subscribe p{margin:3px 0 0;color:var(--muted);font-size:.8rem}
+  .btn{appearance:none;border:0;cursor:pointer;font:600 .85rem Montserrat,sans-serif;border-radius:999px;padding:11px 18px;background:var(--navy);color:var(--white);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+  .btn:hover{background:var(--navy-2)}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .btn.gold:hover{background:#b8955c}
+  .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+
+  .controls{position:sticky;top:0;z-index:5;background:#f7f8fbee;backdrop-filter:blur(6px);padding:10px 0 12px;border-bottom:1px solid var(--line)}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  select,input[type=search]{font:500 .88rem Montserrat,sans-serif;color:var(--ink);background:var(--white);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:42px}
+  select{flex:1 1 220px}
+  input[type=search]{flex:1 1 180px}
+  .seg{display:inline-flex;background:var(--white);border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+  .seg button{border:0;background:none;font:600 .8rem Montserrat,sans-serif;color:var(--muted);padding:0 14px;min-height:39px;cursor:pointer}
+  .seg button[aria-pressed=true]{background:var(--navy);color:var(--white)}
+  .toggle{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+
+  .day{margin-top:22px}
+  .day h3{font-family:"Playfair Display",Georgia,serif;font-size:1.05rem;margin:0 0 8px;display:flex;align-items:baseline;gap:10px}
+  .day h3 .tag{font:700 .62rem Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--gold);color:var(--navy);border-radius:4px;padding:3px 7px}
+  .card{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:10px;padding:13px 15px;margin-bottom:8px;display:grid;grid-template-columns:86px 1fr;gap:4px 14px;align-items:start}
+  .card.away{border-left-color:var(--gold)}
+  .card.event{border-left-color:#9aa7b8}
+  .time{font-weight:700;font-size:.92rem;padding-top:1px}
+  .time.tba{color:var(--muted);font-weight:600;font-size:.78rem}
+  .title{font-weight:600;font-size:.98rem;line-height:1.3}
+  .meta{grid-column:2;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.8rem;color:var(--muted)}
+  .badge{font:700 .62rem Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:4px;padding:3px 7px}
+  .badge.home{background:var(--navy-soft);color:var(--navy)}
+  .badge.away{background:var(--gold-soft);color:var(--gold-ink)}
+  .meta a{text-decoration:none;border-bottom:1px dotted #9aa7b8}
+  .past .card{opacity:.6}
+  .empty{text-align:center;color:var(--muted);padding:50px 10px}
+  footer{color:var(--muted);font-size:.75rem;text-align:center;padding:34px 18px 50px}
+
+  dialog{border:0;border-radius:16px;padding:0;max-width:440px;width:calc(100% - 28px);box-shadow:0 20px 60px #0c234055}
+  dialog::backdrop{background:#0c234099}
+  .dlg-head{background:var(--navy);color:var(--white);padding:18px 20px;border-bottom:3px solid var(--gold)}
+  .dlg-head h2{font-family:"Playfair Display",Georgia,serif;margin:0;font-size:1.25rem}
+  .dlg-head p{margin:4px 0 0;font-size:.8rem;color:#cbd5e3}
+  .dlg-body{padding:16px 20px 20px;display:grid;gap:9px}
+  .dlg-body .btn{justify-content:center}
+  .note{font-size:.74rem;color:var(--muted);line-height:1.45;margin:6px 0 0}
+  .copied{color:var(--gold-ink);font-weight:600}
+  @media (max-width:520px){ .card{grid-template-columns:70px 1fr} header img{width:46px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="ram.png" alt="Allen Academy Rams">
+    <div>
+      <p class="eyebrow">Allen Academy Athletics</p>
+      <h1>Rams Game Schedule</h1>
+      <p id="updated"></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="subscribe">
+    <div>
+      <h2 id="subTitle">Get every game on your phone</h2>
+      <p id="subText">Subscribe once and your calendar stays up to date on its own.</p>
+    </div>
+    <button class="btn gold" id="openSub" type="button">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      Add to my calendar
+    </button>
+  </section>
+
+  <div class="controls">
+    <div class="row">
+      <select id="team" aria-label="Team"></select>
+      <input type="search" id="q" placeholder="Search opponent or place" aria-label="Search">
+    </div>
+    <div class="row" style="margin-top:8px;justify-content:space-between">
+      <div class="seg" role="group" aria-label="Home or away">
+        <button type="button" data-side="all" aria-pressed="true">All</button>
+        <button type="button" data-side="home" aria-pressed="false">Home</button>
+        <button type="button" data-side="away" aria-pressed="false">Away</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="past"> Show past games</label>
+    </div>
+  </div>
+
+  <div id="list"></div>
+</main>
+
+<footer>
+  Times are Central. Pulled hourly from the official Allen Academy schedule.<br>
+  Go Rams!
+</footer>
+
+<dialog id="dlg">
+  <div class="dlg-head">
+    <h2 id="dlgTitle">Add to my calendar</h2>
+    <p id="dlgSub"></p>
+  </div>
+  <div class="dlg-body">
+    <a class="btn" id="lnkApple">iPhone, iPad &amp; Mac Calendar</a>
+    <a class="btn" id="lnkGoogle" target="_blank" rel="noopener">Google Calendar</a>
+    <a class="btn" id="lnkOutlook" target="_blank" rel="noopener">Outlook (school or work)</a>
+    <a class="btn" id="lnkOutlookCom" target="_blank" rel="noopener">Outlook.com</a>
+    <button class="btn ghost" id="copy" type="button">Copy calendar link</button>
+    <p class="note"><strong>Google users:</strong> Google checks subscribed calendars on its own schedule, often only a few times a day. For a last-minute change, this page is always current.</p>
+    <p class="note"><strong>Android:</strong> use the Google Calendar option, then turn on the new calendar under Settings in the Google Calendar app.</p>
+    <button class="btn ghost" id="close" type="button">Close</button>
+  </div>
+</dialog>
+
+<script>
+const DATA = {"events":[{"title":"Middle School Soccer vs. Waco Vanguard","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Waco Vanguard","side":"home","date":"2026-12-03","start":"2026-12-03T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Soccer vs. Cypress Christian","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Cypress Christian","side":"home","date":"2026-12-04","start":"2026-12-04T00:30:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Girls BBall vs. Second Baptist UM Memorial","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Second Baptist UM Memorial","side":"home","date":"2026-12-04","start":"2026-12-04T22:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Boys BBall vs. Second Baptist UM Memorial","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Second Baptist UM Memorial","side":"home","date":"2026-12-04","start":"2026-12-04T23:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall vs. Second Baptist UM Memorial","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Second Baptist UM Memorial","side":"home","date":"2026-12-05","start":"2026-12-05T01:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Soccer @ Providence Classical School","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Providence Classical School","side":"away","date":"2026-12-07","start":"2026-12-07T22:00:00-06:00","time_tba":false,"location":"Providence Classical School"},{"title":"Middle School Soccer vs. Bishop Reicher","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Bishop Reicher","side":"home","date":"2026-12-07","start":"2026-12-07T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall: Snook Tournament","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Snook Tournament","side":"away","date":"2026-12-10","start":"2026-12-10T06:00:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Varsity Boys BBall @ Snook Blue Jays","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Snook Blue Jays","side":"away","date":"2026-12-10","start":"2026-12-10T18:00:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Varsity Boys BBall @ Dime Box","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Dime Box","side":"away","date":"2026-12-10","start":"2026-12-10T21:45:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Middle School Soccer vs. St. Joseph","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"St. Joseph","side":"home","date":"2026-12-10","start":"2026-12-10T22:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Soccer vs. St. Joseph","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"St. Joseph","side":"home","date":"2026-12-11","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall: Snook Tournament","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Snook Tournament","side":"away","date":"2026-12-11","start":"2026-12-11T06:00:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Varsity Boys BBall @ Giddings","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Giddings","side":"away","date":"2026-12-11","start":"2026-12-11T19:15:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Middle School Boys BBall vs. KOR","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"KOR","side":"home","date":"2026-12-11","start":"2026-12-11T22:00:00-06:00","time_tba":false,"location":"Legends Event Center"},{"title":"Middle School Boys BBall vs. KOR","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"KOR","side":"home","date":"2026-12-11","start":"2026-12-11T23:00:00-06:00","time_tba":false,"location":"Legends Event Center"},{"title":"Varsity Boys BBall: Snook Tournament","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Snook Tournament","side":"away","date":"2026-12-12","start":"2026-12-12T06:00:00-06:00","time_tba":false,"location":"Snook High School"},{"title":"Varsity Boys BBall @ Summit Christian Academy-Cedar Park","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Summit Christian Academy-Cedar Park","side":"away","date":"2026-12-19","start":null,"time_tba":true,"location":"Summit Christian Academy"},{"title":"Varsity Boys BBall @ Summit Christian Academy-Cedar Park","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Summit Christian Academy-Cedar Park","side":"away","date":"2026-12-19","start":"2026-12-19T01:30:00-06:00","time_tba":false,"location":"Summit Christian Academy"},{"title":"Middle School Soccer vs. Oakwell Academy","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Oakwell Academy","side":"home","date":"2027-01-07","start":"2027-01-07T22:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Soccer vs. Oakwell Academy","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Oakwell Academy","side":"home","date":"2027-01-07","start":"2027-01-07T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Soccer vs. Northland Christian","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Northland Christian","side":"home","date":"2027-01-08","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Middle School Boys BBall @ Brazos Christian","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Brazos Christian","side":"away","date":"2027-01-08","start":"2027-01-08T18:00:00-06:00","time_tba":false,"location":"Brazos Christian School"},{"title":"Middle School Boys BBall @ Brazos Christian","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Brazos Christian","side":"away","date":"2027-01-08","start":"2027-01-08T18:00:00-06:00","time_tba":false,"location":"Brazos Christian School"},{"title":"Middle School Girls BBall vs. Brazos Christian","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Brazos Christian","side":"home","date":"2027-01-08","start":"2027-01-08T22:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall vs. Brazos Christian","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Brazos Christian","side":"home","date":"2027-01-08","start":"2027-01-08T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall: Richards Tournament","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Richards Tournament","side":"away","date":"2027-01-09","start":"2027-01-09T18:00:00-06:00","time_tba":false,"location":"Richards Independent School DIstrict"},{"title":"Middle School Soccer vs. HCYA","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"HCYA","side":"home","date":"2027-01-11","start":"2027-01-11T22:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Soccer vs. HCYA","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"HCYA","side":"home","date":"2027-01-11","start":"2027-01-11T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Soccer vs. Conroe Covenant","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Conroe Covenant","side":"home","date":"2027-01-12","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall vs. Still Creek Academy","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Still Creek Academy","side":"home","date":"2027-01-13","start":null,"time_tba":true,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall vs. Concordia High School - Pflugerville","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Concordia High School - Pflugerville","side":"home","date":"2027-01-13","start":"2027-01-13T01:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Boys BBall vs. St. Joseph","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"St. Joseph","side":"home","date":"2027-01-14","start":"2027-01-14T22:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall @ St. Joseph","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"St. Joseph","side":"away","date":"2027-01-14","start":"2027-01-14T22:00:00-06:00","time_tba":false,"location":"St. Joseph Catholic Secondary School"},{"title":"Middle School Boys BBall vs. St. Joseph","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"St. Joseph","side":"home","date":"2027-01-14","start":"2027-01-14T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall @ St. Joseph","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"St. Joseph","side":"away","date":"2027-01-14","start":"2027-01-14T23:00:00-06:00","time_tba":false,"location":"St. Joseph Catholic Secondary School"},{"title":"Varsity Soccer vs. Cathedral (JV)","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Cathedral (JV)","side":"home","date":"2027-01-15","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall vs. Summit Christian Academy-Cedar Park","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Summit Christian Academy-Cedar Park","side":"home","date":"2027-01-16","start":null,"time_tba":true,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall vs. Summit Christian Academy-Cedar Park","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Summit Christian Academy-Cedar Park","side":"home","date":"2027-01-16","start":"2027-01-16T01:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Golf: Aggie Cup","team":"Golf","team_slug":"golf","opponent":"Aggie Cup","side":"away","date":"2027-01-16","start":"2027-01-16T14:00:00-06:00","time_tba":false,"location":"Miramont Country Club"},{"title":"Middle School Girls BBall vs. Cornerstone","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Cornerstone","side":"home","date":"2027-01-19","start":"2027-01-19T22:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall vs. Cornerstone","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Cornerstone","side":"home","date":"2027-01-19","start":"2027-01-19T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Boys BBall vs. Cornerstone","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Cornerstone","side":"home","date":"2027-01-20","start":null,"time_tba":true,"location":"Allen Academy - SEC"},{"title":"Varsity Soccer vs. Brazos Christian","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Brazos Christian","side":"home","date":"2027-01-20","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Middle School Boys BBall @ Cornerstone","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Cornerstone","side":"away","date":"2027-01-20","start":"2027-01-20T01:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Soccer: Mini Rams Soccer Camp","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Mini Rams Soccer Camp","side":"home","date":"2027-01-20","start":"2027-01-20T21:30:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Soccer vs. Oakwell Academy","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Oakwell Academy","side":"home","date":"2027-01-21","start":"2027-01-21T22:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Soccer vs. Oakwell Academy","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Oakwell Academy","side":"home","date":"2027-01-21","start":"2027-01-21T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Soccer vs. Providence Classical School","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Providence Classical School","side":"home","date":"2027-01-22","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall vs. Bishop Reicher Catholic-Waco","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Bishop Reicher Catholic-Waco","side":"home","date":"2027-01-22","start":"2027-01-22T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall @ Bishop Reicher Catholic-Waco","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Bishop Reicher Catholic-Waco","side":"away","date":"2027-01-23","start":"2027-01-23T01:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Soccer @ St. Joseph","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"St. Joseph","side":"away","date":"2027-01-25","start":"2027-01-25T22:00:00-06:00","time_tba":false,"location":"St. Joseph Catholic School Athletic Complex"},{"title":"Varsity Soccer @ St. Joseph","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"St. Joseph","side":"away","date":"2027-01-26","start":null,"time_tba":true,"location":"St. Joseph Catholic School Athletic Complex"},{"title":"Varsity Boys BBall vs. St. Joseph","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"St. Joseph","side":"home","date":"2027-01-26","start":"2027-01-26T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall vs. St. Joseph","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"St. Joseph","side":"home","date":"2027-01-27","start":"2027-01-27T01:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Girls BBall: Mini Rams Basketball Camp","team":"Varsity Girls BBall","team_slug":"varsity-girls-bball","opponent":"Mini Rams Basketball Camp","side":"home","date":"2027-01-27","start":"2027-01-27T21:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Soccer @ Waco Valor","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Waco Valor","side":"away","date":"2027-01-27","start":"2027-01-27T23:30:00-06:00","time_tba":false,"location":"Heart of Texas Soccer Association"},{"title":"Middle School Soccer @ Waco Valor","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Waco Valor","side":"away","date":"2027-01-28","start":"2027-01-28T00:30:00-06:00","time_tba":false,"location":"Heart of Texas Soccer Association"},{"title":"Varsity Boys BBall: Mini Rams Basketball Camp","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Mini Rams Basketball Camp","side":"home","date":"2027-01-28","start":"2027-01-28T21:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Soccer @ St. Francis Episcopal","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"St. Francis Episcopal","side":"away","date":"2027-01-29","start":null,"time_tba":true,"location":"TBD"},{"title":"Middle School Boys BBall vs. Cornerstone","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Cornerstone","side":"home","date":"2027-01-29","start":"2027-01-29T22:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Boys BBall vs. Cornerstone","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"Cornerstone","side":"home","date":"2027-01-29","start":"2027-01-29T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall @ Cornerstone","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Cornerstone","side":"away","date":"2027-01-29","start":"2027-01-29T23:30:00-06:00","time_tba":false,"location":"Neal Center"},{"title":"Varsity Boys BBall vs. KOR","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"KOR","side":"home","date":"2027-01-30","start":null,"time_tba":true,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall @ Cornerstone","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"Cornerstone","side":"away","date":"2027-01-30","start":"2027-01-30T00:30:00-06:00","time_tba":false,"location":"Neal Center"},{"title":"Varsity Boys BBall vs. KOR","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"KOR","side":"home","date":"2027-01-30","start":"2027-01-30T01:30:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Soccer @ Northland Christian","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Northland Christian","side":"away","date":"2027-02-02","start":"2027-02-02T01:00:00-06:00","time_tba":false,"location":"Northland Christian School"},{"title":"Middle School Boys BBall @ KOR","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"KOR","side":"away","date":"2027-02-02","start":"2027-02-02T22:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Boys BBall @ KOR","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"KOR","side":"away","date":"2027-02-02","start":"2027-02-02T23:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Boys BBall @ Bishop Reicher Catholic-Waco","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Bishop Reicher Catholic-Waco","side":"away","date":"2027-02-02","start":"2027-02-02T23:00:00-06:00","time_tba":false,"location":"TBD"},{"title":"Varsity Boys BBall @ Bishop Reicher Catholic-Waco","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Bishop Reicher Catholic-Waco","side":"away","date":"2027-02-03","start":"2027-02-03T01:30:00-06:00","time_tba":false,"location":"TBD"},{"title":"Middle School Boys BBall: District Tournament","team":"Middle School Boys BBall","team_slug":"middle-school-boys-bball","opponent":"District Tournament","side":"home","date":"2027-02-04","start":"2027-02-04T18:00:00-06:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Girls BBall: District Tournament","team":"Middle School Girls BBall","team_slug":"middle-school-girls-bball","opponent":"District Tournament","side":"away","date":"2027-02-04","start":"2027-02-04T18:00:00-06:00","time_tba":false,"location":"St. Joseph Catholic Secondary School"},{"title":"Varsity Soccer @ Conroe Covenant","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Conroe Covenant","side":"away","date":"2027-02-05","start":"2027-02-05T01:00:00-06:00","time_tba":false,"location":"Conroe Covenant Christian-Conroe"},{"title":"Middle School Soccer @ Texas Wind","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Texas Wind","side":"away","date":"2027-02-05","start":"2027-02-05T23:00:00-06:00","time_tba":false,"location":"TBD"},{"title":"Varsity Boys BBall @ St. Joseph","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"St. Joseph","side":"away","date":"2027-02-05","start":"2027-02-05T23:00:00-06:00","time_tba":false,"location":"TBD"},{"title":"Middle School Soccer @ Texas Wind","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Texas Wind","side":"away","date":"2027-02-06","start":"2027-02-06T00:30:00-06:00","time_tba":false,"location":"TBD"},{"title":"Varsity Boys BBall @ St. Joseph","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"St. Joseph","side":"away","date":"2027-02-06","start":"2027-02-06T01:30:00-06:00","time_tba":false,"location":"TBD"},{"title":"Varsity Soccer @ Cathedral (JV)","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Cathedral (JV)","side":"away","date":"2027-02-08","start":"2027-02-08T18:00:00-06:00","time_tba":false,"location":"TBD"},{"title":"Middle School Soccer @ Waco Valor","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Waco Valor","side":"away","date":"2027-02-08","start":"2027-02-08T23:00:00-06:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Soccer vs. Waco Valor","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Waco Valor","side":"home","date":"2027-02-09","start":null,"time_tba":true,"location":"Allen Academy-Baker Field"},{"title":"Varsity Boys BBall @ Concordia High School - Pflugerville","team":"Varsity Boys BBall","team_slug":"varsity-boys-bball","opponent":"Concordia High School - Pflugerville","side":"away","date":"2027-02-10","start":null,"time_tba":true,"location":"Zion Lutheran Church"},{"title":"Middle School Soccer @ Bishop Reicher","team":"Middle School Soccer","team_slug":"middle-school-soccer","opponent":"Bishop Reicher","side":"away","date":"2027-02-11","start":"2027-02-11T23:15:00-06:00","time_tba":false,"location":"Bishop Reicher High School"},{"title":"Varsity Soccer @ Brazos Christian","team":"Varsity Soccer","team_slug":"varsity-soccer","opponent":"Brazos Christian","side":"away","date":"2027-02-12","start":null,"time_tba":true,"location":"Brazos Christian School"},{"title":"Varsity Baseball @ Brazos Christian","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Brazos Christian","side":"away","date":"2027-02-17","start":null,"time_tba":true,"location":"Travis Major Field"},{"title":"Varsity Baseball vs. Bellville Faith Academy","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Bellville Faith Academy","side":"home","date":"2027-02-20","start":null,"time_tba":true,"location":"Travis Major Field"},{"title":"Varsity Baseball @ Somerville","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Somerville","side":"away","date":"2027-02-23","start":null,"time_tba":true,"location":"Somerville High School"},{"title":"Golf: Kinkaid Tourney","team":"Golf","team_slug":"golf","opponent":"Kinkaid Tourney","side":"away","date":"2027-02-23","start":"2027-02-23T14:00:00-06:00","time_tba":false,"location":"BlackHorse Golf Club"},{"title":"Varsity Baseball vs. Somerville","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Somerville","side":"home","date":"2027-02-27","start":null,"time_tba":true,"location":"Travis Major Field"},{"title":"MS Track and Field @ Somerville ISD","team":"MS Track and Field","team_slug":"ms-track-and-field","opponent":"Somerville ISD","side":"away","date":"2027-03-01","start":"2027-03-01T18:00:00-06:00","time_tba":false,"location":"Somerville High School"},{"title":"Varsity Baseball vs. Second Baptist UM Memorial","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Second Baptist UM Memorial","side":"home","date":"2027-03-02","start":"2027-03-02T22:00:00-06:00","time_tba":false,"location":"Allen Academy-Baseball Field"},{"title":"Varsity Tennis @ Missouri City Rec & Tennis","team":"Varsity Tennis","team_slug":"varsity-tennis","opponent":"Missouri City Rec & Tennis","side":"away","date":"2027-03-04","start":"2027-03-04T14:00:00-06:00","time_tba":false,"location":"TBD"},{"title":"HS Track and Field @ Somerville ISD","team":"HS Track and Field","team_slug":"hs-track-and-field","opponent":"Somerville ISD","side":"away","date":"2027-03-04","start":"2027-03-04T18:00:00-06:00","time_tba":false,"location":"Somerville High School"},{"title":"Varsity Baseball @ North Zulch","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"North Zulch","side":"away","date":"2027-03-09","start":null,"time_tba":true,"location":"North Zulch Independent School District"},{"title":"Varsity Baseball vs. New Braunfels Christian Academy","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"New Braunfels Christian Academy","side":"home","date":"2027-03-11","start":null,"time_tba":true,"location":"Travis Major Field"},{"title":"Varsity Baseball @ New Braunfels Christian Academy","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"New Braunfels Christian Academy","side":"away","date":"2027-03-12","start":null,"time_tba":true,"location":"Travis Major Field"},{"title":"Varsity Baseball vs. St Joseph's","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"St Joseph's","side":"home","date":"2027-03-23","start":"2027-03-23T05:00:00-05:00","time_tba":false,"location":"Allen Academy-Baseball Field"},{"title":"Golf: TAPPS District 3 Tourney","team":"Golf","team_slug":"golf","opponent":"TAPPS District 3 Tourney","side":"away","date":"2027-03-23","start":"2027-03-23T13:00:00-05:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Varsity Tennis @ Missouri City Rec & Tennis","team":"Varsity Tennis","team_slug":"varsity-tennis","opponent":"Missouri City Rec & Tennis","side":"away","date":"2027-03-25","start":"2027-03-25T13:00:00-05:00","time_tba":false,"location":"TBD"},{"title":"Varsity Baseball @ St Joseph's","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"St Joseph's","side":"away","date":"2027-03-26","start":"2027-03-26T05:00:00-05:00","time_tba":false,"location":"St. Joseph Catholic School Athletic Complex"},{"title":"Varsity Baseball vs. Hill Country Christian School - San Marcos","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Hill Country Christian School - San Marcos","side":"home","date":"2027-03-30","start":"2027-03-30T05:00:00-05:00","time_tba":false,"location":"Allen Academy-Baseball Field"},{"title":"Middle School Baseball vs. St. Joseph","team":"Middle School Baseball","team_slug":"middle-school-baseball","opponent":"St. Joseph","side":"home","date":"2027-03-30","start":"2027-03-30T21:00:00-05:00","time_tba":false,"location":"Travis Major Field"},{"title":"Varsity Tennis: Navasota Rattler Invitational","team":"Varsity Tennis","team_slug":"varsity-tennis","opponent":"Navasota Rattler Invitational","side":"away","date":"2027-04-01","start":"2027-04-01T13:00:00-05:00","time_tba":false,"location":"TBD"},{"title":"MS Track and Field: MS Allen Academy Track Meet","team":"MS Track and Field","team_slug":"ms-track-and-field","opponent":"MS Allen Academy Track Meet","side":"home","date":"2027-04-01","start":"2027-04-01T20:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Baseball @ Hill Country Christian School - San Marcos","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Hill Country Christian School - San Marcos","side":"away","date":"2027-04-02","start":"2027-04-02T05:00:00-05:00","time_tba":false,"location":"Hill Country Christian School"},{"title":"HS Track and Field: Allen Academy Ram Relays","team":"HS Track and Field","team_slug":"hs-track-and-field","opponent":"Allen Academy Ram Relays","side":"home","date":"2027-04-03","start":"2027-04-03T15:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Baseball @ Concordia High School-Pflugerville","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Concordia High School-Pflugerville","side":"away","date":"2027-04-06","start":"2027-04-06T05:00:00-05:00","time_tba":false,"location":"Concordia Pflugerville Baseball Field"},{"title":"Golf: TAPPS South Regional Tourney","team":"Golf","team_slug":"golf","opponent":"TAPPS South Regional Tourney","side":"away","date":"2027-04-06","start":"2027-04-06T13:00:00-05:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"HS Track and Field: Battle of the Brazos","team":"HS Track and Field","team_slug":"hs-track-and-field","opponent":"Battle of the Brazos","side":"home","date":"2027-04-08","start":"2027-04-08T20:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Baseball vs. Concordia High School-Pflugerville","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Concordia High School-Pflugerville","side":"home","date":"2027-04-09","start":"2027-04-09T05:00:00-05:00","time_tba":false,"location":"Travis Major Field"},{"title":"MS Track and Field: MS Allen Academy Track Meet","team":"MS Track and Field","team_slug":"ms-track-and-field","opponent":"MS Allen Academy Track Meet","side":"home","date":"2027-04-09","start":"2027-04-09T20:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"HS Track and Field: District Track Meet","team":"HS Track and Field","team_slug":"hs-track-and-field","opponent":"District Track Meet","side":"home","date":"2027-04-12","start":"2027-04-12T15:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Middle School Baseball @ St. Joseph","team":"Middle School Baseball","team_slug":"middle-school-baseball","opponent":"St. Joseph","side":"away","date":"2027-04-12","start":"2027-04-12T21:00:00-05:00","time_tba":false,"location":"St. Joseph Catholic School Athletic Complex"},{"title":"Varsity Baseball vs. Bishop Reicher Catholic-Waco","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Bishop Reicher Catholic-Waco","side":"home","date":"2027-04-13","start":"2027-04-13T05:00:00-05:00","time_tba":false,"location":"Allen Academy-Baseball Field"},{"title":"MS Track and Field: MS Allen Academy Track Meet","team":"MS Track and Field","team_slug":"ms-track-and-field","opponent":"MS Allen Academy Track Meet","side":"home","date":"2027-04-15","start":"2027-04-15T20:00:00-05:00","time_tba":false,"location":"Allen Academy-Baker Field"},{"title":"Varsity Baseball @ Bishop Reicher Catholic-Waco","team":"Varsity Baseball","team_slug":"varsity-baseball","opponent":"Bishop Reicher Catholic-Waco","side":"away","date":"2027-04-16","start":"2027-04-16T05:00:00-05:00","time_tba":false,"location":"Bishop Reicher High School"},{"title":"Golf: TAPPS State Tourney","team":"Golf","team_slug":"golf","opponent":"TAPPS State Tourney","side":"away","date":"2027-04-19","start":"2027-04-19T13:00:00-05:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Baseball @ Brazos Christian","team":"Middle School Baseball","team_slug":"middle-school-baseball","opponent":"Brazos Christian","side":"away","date":"2027-04-19","start":"2027-04-19T17:00:00-05:00","time_tba":false,"location":"Travis Major Field"},{"title":"Golf: TAPPS State Tourney","team":"Golf","team_slug":"golf","opponent":"TAPPS State Tourney","side":"away","date":"2027-04-20","start":"2027-04-20T13:00:00-05:00","time_tba":false,"location":"Allen Academy - SEC"},{"title":"Middle School Baseball @ Waco Valor","team":"Middle School Baseball","team_slug":"middle-school-baseball","opponent":"Waco Valor","side":"away","date":"2027-04-22","start":"2027-04-22T21:00:00-05:00","time_tba":false,"location":"TBD"},{"title":"Middle School Baseball vs. Waco Valor","team":"Middle School Baseball","team_slug":"middle-school-baseball","opponent":"Waco Valor","side":"home","date":"2027-04-29","start":"2027-04-29T21:00:00-05:00","time_tba":false,"location":"Allen Academy-Baseball Field"}],"teams":[{"slug":"golf","name":"Golf","count":6},{"slug":"hs-track-and-field","name":"HS Track and Field","count":4},{"slug":"ms-track-and-field","name":"MS Track and Field","count":4},{"slug":"middle-school-baseball","name":"Middle School Baseball","count":5},{"slug":"middle-school-boys-bball","name":"Middle School Boys BBall","count":14},{"slug":"middle-school-girls-bball","name":"Middle School Girls BBall","count":11},{"slug":"middle-school-soccer","name":"Middle School Soccer","count":17},{"slug":"varsity-baseball","name":"Varsity Baseball","count":16},{"slug":"varsity-boys-bball","name":"Varsity Boys BBall","count":25},{"slug":"varsity-girls-bball","name":"Varsity Girls BBall","count":1},{"slug":"varsity-soccer","name":"Varsity Soccer","count":15},{"slug":"varsity-tennis","name":"Varsity Tennis","count":3}],"updated":"2026-12-03T22:17:38+00:00","calendarName":"Allen Academy Rams Athletics"};
+const TZ = 'America/Chicago';
+const $ = s => document.querySelector(s);
+const state = { team: 'all', side: 'all', q: '', past: false };
+
+const fmtTime = new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+const fmtDay = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const todayISO = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+const plusDays = n => { const d = new Date(todayISO + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+// Updated stamp
+(() => {
+  const u = new Date(DATA.updated);
+  $('#updated').textContent = 'Updated ' + u.toLocaleString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+})();
+
+// Team picker
+$('#team').innerHTML = '<option value="all">All teams</option>' +
+  DATA.teams.map(t => `<option value="${t.slug}">${esc(t.name)}</option>`).join('');
+
+// Remember choices on this device
+try { const saved = JSON.parse(localStorage.getItem('rams-sched') || '{}'); Object.assign(state, saved, { q: '' }); } catch (e) {}
+const save = () => { try { localStorage.setItem('rams-sched', JSON.stringify({ team: state.team, side: state.side, past: state.past })); } catch (e) {} };
+if (!DATA.teams.some(t => t.slug === state.team)) state.team = 'all';
+$('#team').value = state.team;
+$('#past').checked = state.past;
+document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.side === state.side)));
+
+function render() {
+  const q = state.q.trim().toLowerCase();
+  const list = DATA.events.filter(e =>
+    (state.team === 'all' || e.team_slug === state.team) &&
+    (state.side === 'all' || e.side === state.side) &&
+    (state.past || e.date >= todayISO) &&
+    (!q || (e.title + ' ' + e.location).toLowerCase().includes(q)));
+
+  if (!list.length) { $('#list').innerHTML = '<p class="empty">No games match these filters.</p>'; updateSub(); return; }
+
+  const byDay = {};
+  list.forEach(e => (byDay[e.date] = byDay[e.date] || []).push(e));
+  const tomorrow = plusDays(1);
+  $('#list').innerHTML = Object.keys(byDay).sort().map(d => {
+    const tag = d === todayISO ? '<span class="tag">Today</span>' : d === tomorrow ? '<span class="tag">Tomorrow</span>' : '';
+    const cards = byDay[d].map(e => {
+      const time = e.time_tba ? '<div class="time tba">Time TBA</div>' : `<div class="time">${fmtTime.format(new Date(e.start))}</div>`;
+      const badge = e.side === 'home' ? '<span class="badge home">Home</span>' : e.side === 'away' ? '<span class="badge away">Away</span>' : '';
+      const map = e.location ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.location)}" target="_blank" rel="noopener">${esc(e.location)}</a>` : '';
+      return `<div class="card ${e.side}">${time}<div class="title">${esc(e.title)}</div><div class="meta">${badge}${map}</div></div>`;
+    }).join('');
+    return `<section class="day ${d < todayISO ? 'past' : ''}"><h3>${fmtDay(d)} ${tag}</h3>${cards}</section>`;
+  }).join('');
+  updateSub();
+}
+
+// Subscribe links follow the team filter
+function feedInfo() {
+  const base = location.href.split(/[?#]/)[0].replace(/[^/]*$/, '');
+  const t = DATA.teams.find(t => t.slug === state.team);
+  const url = t ? base + 'feeds/' + t.slug + '.ics' : base + 'calendar.ics';
+  const name = t ? 'Allen Academy ' + t.name : DATA.calendarName;
+  return { url, name, team: t };
+}
+function updateSub() {
+  const f = feedInfo();
+  $('#subTitle').textContent = f.team ? `Get ${f.team.name} on your phone` : 'Get every game on your phone';
+  $('#subText').textContent = f.team ? 'Subscribe to just this team. Pick "All teams" below for everything.' : 'Subscribe once and your calendar stays up to date on its own. Pick a team below to subscribe to just that team.';
+}
+function openSub() {
+  const f = feedInfo();
+  const webcal = f.url.replace(/^https?:/, 'webcal:');
+  $('#dlgTitle').textContent = 'Add to my calendar';
+  $('#dlgSub').textContent = f.name;
+  $('#lnkApple').href = webcal;
+  $('#lnkGoogle').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal);
+  $('#lnkOutlook').href = 'https://outlook.office.com/calendar/0/addfromweb?url=' + encodeURIComponent(f.url) + '&name=' + encodeURIComponent(f.name);
+  $('#lnkOutlookCom').href = 'https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(f.url) + '&name=' + encodeURIComponent(f.name);
+  $('#copy').textContent = 'Copy calendar link';
+  $('#copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(f.url); $('#copy').innerHTML = '<span class="copied">Link copied</span>'; }
+    catch (e) { prompt('Copy this link:', f.url); }
+  };
+  $('#dlg').showModal();
+}
+
+$('#openSub').onclick = openSub;
+$('#close').onclick = () => $('#dlg').close();
+$('#team').onchange = e => { state.team = e.target.value; save(); render(); };
+$('#q').oninput = e => { state.q = e.target.value; render(); };
+$('#past').onchange = e => { state.past = e.target.checked; save(); render(); };
+document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
+  state.side = b.dataset.side; save();
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+});
+render();
+</script>
+</body>
+</html>
