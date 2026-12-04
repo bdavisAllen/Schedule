@@ -1,14 +1,7 @@
 {
-  "scraped_at": "2026-12-03T22:22:12+00:00",
-  "expected": 123,
+  "scraped_at": "2026-12-04T01:19:24+00:00",
+  "expected": 122,
   "rows": [
-    {
-      "home": "Middle School Soccer",
-      "away": "Waco Vanguard",
-      "when": "THUR 12/3/2026 5:00 PM",
-      "location": "Allen Academy-Baker Field",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
-    },
     {
       "home": "Varsity Soccer",
       "away": "Cypress Christian",

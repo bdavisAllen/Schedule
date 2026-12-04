@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-03T22:22:12+00:00",
+ "updated": "2026-12-04T01:19:24+00:00",
  "events": [
-  {
-   "uid": "553f8c4f57d10b418511@allenacademy-rams",
-   "team": "Middle School Soccer",
-   "team_slug": "middle-school-soccer",
-   "opponent": "Waco Vanguard",
-   "side": "home",
-   "title": "Middle School Soccer vs. Waco Vanguard",
-   "date": "2026-12-03",
-   "start": "2026-12-03T17:00:00-06:00",
-   "end": "2026-12-03T19:00:00-06:00",
-   "time_tba": false,
-   "location": "Allen Academy-Baker Field",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "f152cfecef8798b5433c05c7a446307eb2235728"
-  },
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
    "team": "Varsity Soccer",
