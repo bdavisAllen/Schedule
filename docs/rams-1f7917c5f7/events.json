@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:13:41+00:00",
+ "updated": "2026-12-04T19:10:51+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -1410,6 +1410,22 @@
    "digest": "cf6424d2d1838ac9b74af4ce45193b1704f977a3"
   },
   {
+   "uid": "ec15a28520b0958a3355@allenacademy-rams",
+   "team": "Golf",
+   "team_slug": "golf",
+   "opponent": "Providence Classical School",
+   "side": "away",
+   "title": "Golf @ Providence Classical School",
+   "date": "2027-03-01",
+   "start": "2027-03-01T07:30:00-06:00",
+   "end": "2027-03-01T13:30:00-06:00",
+   "time_tba": false,
+   "location": "TBD",
+   "modified": "2026-12-04T19:10:51+00:00",
+   "sequence": 0,
+   "digest": "749e7d1e85d22e6092573c79bca56987b23e1901"
+  },
+  {
    "uid": "c7a26c8524fe19583e91@allenacademy-rams",
    "team": "MS Track and Field",
    "team_slug": "ms-track-and-field",
@@ -1522,6 +1538,22 @@
    "digest": "2fb9dc51fe03e5b7bcbd4164583fb8cffcd3dd67"
   },
   {
+   "uid": "7187f5e1c864616dca66@allenacademy-rams",
+   "team": "Middle School Baseball",
+   "team_slug": "middle-school-baseball",
+   "opponent": "Brazos Christian",
+   "side": "home",
+   "title": "Middle School Baseball vs. Brazos Christian",
+   "date": "2027-03-22",
+   "start": "2027-03-22T16:00:00-05:00",
+   "end": "2027-03-22T18:00:00-05:00",
+   "time_tba": false,
+   "location": "Allen Academy-Baseball Field",
+   "modified": "2026-12-04T19:10:51+00:00",
+   "sequence": 0,
+   "digest": "d63124de5a7b4f8d3f645c511fcf5caf684a79f0"
+  },
+  {
    "uid": "a5a41ffce4935a6b6df4@allenacademy-rams",
    "team": "Varsity Baseball",
    "team_slug": "varsity-baseball",
@@ -1584,6 +1616,22 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 1,
    "digest": "e5e0250e713d6e802593c97e7758c8752074aeb4"
+  },
+  {
+   "uid": "4aac869c9c983dc638d2@allenacademy-rams",
+   "team": "MS Golf",
+   "team_slug": "ms-golf",
+   "opponent": "Providence Classical School",
+   "side": "away",
+   "title": "MS Golf @ Providence Classical School",
+   "date": "2027-03-29",
+   "start": "2027-03-29T12:00:00-05:00",
+   "end": "2027-03-29T18:00:00-05:00",
+   "time_tba": false,
+   "location": "TBD",
+   "modified": "2026-12-04T19:10:51+00:00",
+   "sequence": 0,
+   "digest": "0d5a4a827ebe9c391f24258ba64dc9b1eb082190"
   },
   {
    "uid": "82c0d237c475e494c910@allenacademy-rams",

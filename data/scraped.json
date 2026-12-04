@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T17:13:41+00:00",
-  "expected": 122,
+  "scraped_at": "2026-12-04T19:10:51+00:00",
+  "expected": 125,
   "rows": [
     {
       "home": "Varsity Soccer",
@@ -633,6 +633,13 @@
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
     },
     {
+      "home": "Providence Classical School",
+      "away": "Golf",
+      "when": "MON 3/1/2027 7:30 AM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
       "home": "Somerville ISD",
       "away": "MS Track and Field",
       "when": "MON 3/1/2027 12:00 PM",
@@ -682,6 +689,13 @@
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511987"
     },
     {
+      "home": "Middle School Baseball",
+      "away": "Brazos Christian",
+      "when": "MON 3/22/2027 4:00 PM",
+      "location": "Allen Academy-Baseball Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
+    },
+    {
       "home": "Varsity Baseball",
       "away": "St Joseph's",
       "when": "TUES 3/23/2027 12:00 AM",
@@ -708,6 +722,13 @@
       "when": "FRI 3/26/2027 12:00 AM",
       "location": "St. Joseph Catholic School Athletic Complex",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511899"
+    },
+    {
+      "home": "Providence Classical School",
+      "away": "MS Golf",
+      "when": "MON 3/29/2027 12:00 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
     },
     {
       "home": "Varsity Baseball",

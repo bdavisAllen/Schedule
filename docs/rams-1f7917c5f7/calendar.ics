@@ -1173,6 +1173,19 @@ DESCRIPTION:Varsity Baseball\nHome\nLatest schedule: https://allenacademy
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ec15a28520b0958a3355@allenacademy-rams
+DTSTAMP:20261204T191051Z
+LAST-MODIFIED:20261204T191051Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270301T073000
+DTEND;TZID=America/Chicago:20270301T133000
+SUMMARY:Golf @ Providence Classical School
+LOCATION:TBD
+DESCRIPTION:Golf\nAway\nLatest schedule: https://allenacademy.teamsnapsit
+ es.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c7a26c8524fe19583e91@allenacademy-rams
 DTSTAMP:20261203T222212Z
 LAST-MODIFIED:20261203T222212Z
@@ -1266,6 +1279,19 @@ DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7187f5e1c864616dca66@allenacademy-rams
+DTSTAMP:20261204T191051Z
+LAST-MODIFIED:20261204T191051Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270322T160000
+DTEND;TZID=America/Chicago:20270322T180000
+SUMMARY:Middle School Baseball vs. Brazos Christian
+LOCATION:Allen Academy-Baseball Field
+DESCRIPTION:Middle School Baseball\nHome\nLatest schedule: https://allena
+ cademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a5a41ffce4935a6b6df4@allenacademy-rams
 DTSTAMP:20261203T222212Z
 LAST-MODIFIED:20261203T222212Z
@@ -1317,6 +1343,19 @@ SUMMARY:Varsity Baseball @ St Joseph's (Time TBA)
 LOCATION:St. Joseph Catholic School Athletic Complex
 DESCRIPTION:Varsity Baseball\nAway\nTime to be announced\nLatest schedule
  : https://allenacademy.teamsnapsites.com/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4aac869c9c983dc638d2@allenacademy-rams
+DTSTAMP:20261204T191051Z
+LAST-MODIFIED:20261204T191051Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20270329T120000
+DTEND;TZID=America/Chicago:20270329T180000
+SUMMARY:MS Golf @ Providence Classical School
+LOCATION:TBD
+DESCRIPTION:MS Golf\nAway\nLatest schedule: https://allenacademy.teamsnap
+ sites.com/schedule/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
