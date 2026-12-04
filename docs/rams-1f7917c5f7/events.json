@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:56:18+00:00",
+ "updated": "2026-12-04T21:56:14+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -220,10 +220,10 @@
    "start": "2026-12-11T16:00:00-06:00",
    "end": "2026-12-11T18:00:00-06:00",
    "time_tba": false,
-   "location": "Legends Event Center",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "4cb80283f3ef075715c0cff99fe11f82593c0d1f"
+   "location": "Sam Rayburn",
+   "modified": "2026-12-04T21:56:14+00:00",
+   "sequence": 2,
+   "digest": "32b059987197fb4c988e7f82e5702d5cecff18fb"
   },
   {
    "uid": "20ea431e3c8378c86494@allenacademy-rams",
@@ -236,10 +236,10 @@
    "start": "2026-12-11T17:00:00-06:00",
    "end": "2026-12-11T19:00:00-06:00",
    "time_tba": false,
-   "location": "Legends Event Center",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "95482133bf94d035c898bf7c26784f28f10aaa21"
+   "location": "Sam Rayburn",
+   "modified": "2026-12-04T21:56:14+00:00",
+   "sequence": 2,
+   "digest": "f16ab30eb682858fc64b9a57ca61a6c7a0fee70b"
   },
   {
    "uid": "3a64b2e134f0e66a999d@allenacademy-rams",

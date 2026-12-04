@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T20:56:18+00:00",
+  "scraped_at": "2026-12-04T21:56:14+00:00",
   "expected": 125,
   "rows": [
     {
@@ -97,15 +97,15 @@
       "home": "Middle School Boys BBall",
       "away": "KOR",
       "when": "FRI 12/11/2026 4:00 PM",
-      "location": "Legends Event Center",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511973"
+      "location": "Sam Rayburn",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=80229106"
     },
     {
       "home": "Middle School Boys BBall",
       "away": "KOR",
       "when": "FRI 12/11/2026 5:00 PM",
-      "location": "Legends Event Center",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511973"
+      "location": "Sam Rayburn",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=80229106"
     },
     {
       "home": "Parents night out",
