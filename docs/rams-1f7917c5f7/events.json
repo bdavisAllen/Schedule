@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:58:07+00:00",
+ "updated": "2026-12-05T01:26:35+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -16,38 +16,6 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 0,
    "digest": "e57b9e9123c8bdc0064893c0ee68dddf85a7813c"
-  },
-  {
-   "uid": "725d50381842527499e0@allenacademy-rams",
-   "team": "Middle School Girls BBall",
-   "team_slug": "middle-school-girls-bball",
-   "opponent": "Second Baptist UM Memorial",
-   "side": "home",
-   "title": "Middle School Girls BBall vs. Second Baptist UM Memorial",
-   "date": "2026-12-04",
-   "start": "2026-12-04T16:30:00-06:00",
-   "end": "2026-12-04T18:30:00-06:00",
-   "time_tba": false,
-   "location": "Allen Academy - SEC",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "3ae55280206eb3cf8ee2f451dc52908b703b8108"
-  },
-  {
-   "uid": "920a7475e956e50b1ddf@allenacademy-rams",
-   "team": "Middle School Boys BBall",
-   "team_slug": "middle-school-boys-bball",
-   "opponent": "Second Baptist UM Memorial",
-   "side": "home",
-   "title": "Middle School Boys BBall vs. Second Baptist UM Memorial",
-   "date": "2026-12-04",
-   "start": "2026-12-04T17:30:00-06:00",
-   "end": "2026-12-04T19:30:00-06:00",
-   "time_tba": false,
-   "location": "Allen Academy - SEC",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "3eba0e9db534435400aa5e3f1d9ac6b0dcbad3c9"
   },
   {
    "uid": "6feae3970cb885e51a89@allenacademy-rams",
