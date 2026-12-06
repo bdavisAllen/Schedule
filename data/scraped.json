@@ -1,14 +1,7 @@
 {
-  "scraped_at": "2026-12-05T23:47:51+00:00",
-  "expected": 122,
+  "scraped_at": "2026-12-06T01:12:45+00:00",
+  "expected": 121,
   "rows": [
-    {
-      "home": "Varsity Boys BBall",
-      "away": "Second Baptist UM Memorial",
-      "when": "FRI 12/4/2026 7:00 PM",
-      "location": "Allen Academy - SEC",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
-    },
     {
       "home": "Providence Classical School",
       "away": "Varsity Soccer",
