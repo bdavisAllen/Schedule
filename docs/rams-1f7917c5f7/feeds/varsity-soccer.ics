@@ -38,19 +38,6 @@ DESCRIPTION:Varsity Soccer\nHome\nLatest schedule: https://allenacademy.t
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:e90b33352836ab3a8936@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20261207T160000
-DTEND;TZID=America/Chicago:20261207T180000
-SUMMARY:Varsity Soccer @ Providence Classical School
-LOCATION:Providence Classical School
-DESCRIPTION:Varsity Soccer\nAway\nLatest schedule: https://allenacademy.t
- eamsnapsites.com/schedule/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:0fbe36d8ba0a3a8cfdb8@allenacademy-rams
 DTSTAMP:20261203T222212Z
 LAST-MODIFIED:20261203T222212Z

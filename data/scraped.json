@@ -1,21 +1,7 @@
 {
-  "scraped_at": "2026-12-07T23:11:49+00:00",
-  "expected": 121,
+  "scraped_at": "2026-12-08T01:19:16+00:00",
+  "expected": 119,
   "rows": [
-    {
-      "home": "Providence Classical School",
-      "away": "Varsity Soccer",
-      "when": "MON 12/7/2026 4:00 PM",
-      "location": "Providence Classical School",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511868"
-    },
-    {
-      "home": "Middle School Soccer",
-      "away": "Bishop Reicher",
-      "when": "MON 12/7/2026 5:00 PM",
-      "location": "Allen Academy-Baker Field",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
-    },
     {
       "home": "Snook Tournament",
       "away": "Varsity Boys BBall",
