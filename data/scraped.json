@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T19:28:27+00:00",
+  "scraped_at": "2026-12-10T21:20:50+00:00",
   "expected": 119,
   "rows": [
     {
@@ -115,20 +115,6 @@
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
     },
     {
-      "home": "Brazos Christian",
-      "away": "Middle School Boys BBall",
-      "when": "FRI 1/8/2027 12:00 PM",
-      "location": "Brazos Christian School",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511702"
-    },
-    {
-      "home": "Brazos Christian",
-      "away": "Middle School Boys BBall",
-      "when": "FRI 1/8/2027 12:00 PM",
-      "location": "Brazos Christian School",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511702"
-    },
-    {
       "home": "Middle School Girls BBall",
       "away": "Brazos Christian",
       "when": "FRI 1/8/2027 4:00 PM",
@@ -139,6 +125,20 @@
       "home": "Middle School Girls BBall",
       "away": "Brazos Christian",
       "when": "FRI 1/8/2027 5:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Brazos Christian",
+      "when": "FRI 1/8/2027 6:00 PM",
+      "location": "Allen Academy - SEC",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
+    },
+    {
+      "home": "Middle School Boys BBall",
+      "away": "Brazos Christian",
+      "when": "FRI 1/8/2027 7:00 PM",
       "location": "Allen Academy - SEC",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511963"
     },

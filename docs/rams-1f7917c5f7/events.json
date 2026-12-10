@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:28:27+00:00",
+ "updated": "2026-12-10T21:20:50+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -274,38 +274,6 @@
    "digest": "4d8134b9e1a7a93704091c5a692732e57f7af562"
   },
   {
-   "uid": "ed993606f8339a96d076@allenacademy-rams",
-   "team": "Middle School Boys BBall",
-   "team_slug": "middle-school-boys-bball",
-   "opponent": "Brazos Christian",
-   "side": "away",
-   "title": "Middle School Boys BBall @ Brazos Christian",
-   "date": "2027-01-08",
-   "start": "2027-01-08T12:00:00-06:00",
-   "end": "2027-01-08T14:00:00-06:00",
-   "time_tba": false,
-   "location": "Brazos Christian School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "e28ee39dd95636eeb858598d38f48259217d34e2"
-  },
-  {
-   "uid": "1c3160f7cef35debd87a@allenacademy-rams",
-   "team": "Middle School Boys BBall",
-   "team_slug": "middle-school-boys-bball",
-   "opponent": "Brazos Christian",
-   "side": "away",
-   "title": "Middle School Boys BBall @ Brazos Christian",
-   "date": "2027-01-08",
-   "start": "2027-01-08T12:00:00-06:00",
-   "end": "2027-01-08T14:00:00-06:00",
-   "time_tba": false,
-   "location": "Brazos Christian School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "e28ee39dd95636eeb858598d38f48259217d34e2"
-  },
-  {
    "uid": "abbf34c091570849413e@allenacademy-rams",
    "team": "Middle School Girls BBall",
    "team_slug": "middle-school-girls-bball",
@@ -336,6 +304,38 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 1,
    "digest": "418a62ac4b842bc3954249a24f641d4254c5316e"
+  },
+  {
+   "uid": "ed993606f8339a96d076@allenacademy-rams",
+   "team": "Middle School Boys BBall",
+   "team_slug": "middle-school-boys-bball",
+   "opponent": "Brazos Christian",
+   "side": "home",
+   "title": "Middle School Boys BBall vs. Brazos Christian",
+   "date": "2027-01-08",
+   "start": "2027-01-08T18:00:00-06:00",
+   "end": "2027-01-08T20:00:00-06:00",
+   "time_tba": false,
+   "location": "Allen Academy - SEC",
+   "modified": "2026-12-10T21:20:50+00:00",
+   "sequence": 2,
+   "digest": "77c050159abf7154015c1b5256dc015e55ad7b4e"
+  },
+  {
+   "uid": "1c3160f7cef35debd87a@allenacademy-rams",
+   "team": "Middle School Boys BBall",
+   "team_slug": "middle-school-boys-bball",
+   "opponent": "Brazos Christian",
+   "side": "home",
+   "title": "Middle School Boys BBall vs. Brazos Christian",
+   "date": "2027-01-08",
+   "start": "2027-01-08T19:00:00-06:00",
+   "end": "2027-01-08T21:00:00-06:00",
+   "time_tba": false,
+   "location": "Allen Academy - SEC",
+   "modified": "2026-12-10T21:20:50+00:00",
+   "sequence": 2,
+   "digest": "ab4f22dfbe6832a186200d2c0b783c1339a3aa4a"
   },
   {
    "uid": "6fee5822638f42fc32a4@allenacademy-rams",

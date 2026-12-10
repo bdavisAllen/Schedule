@@ -52,27 +52,27 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ed993606f8339a96d076@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20270108T120000
-DTEND;TZID=America/Chicago:20270108T140000
-SUMMARY:Middle School Boys BBall @ Brazos Christian
-LOCATION:Brazos Christian School
-DESCRIPTION:Middle School Boys BBall\nAway\nLatest schedule: https://alle
+DTSTAMP:20261210T212050Z
+LAST-MODIFIED:20261210T212050Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270108T180000
+DTEND;TZID=America/Chicago:20270108T200000
+SUMMARY:Middle School Boys BBall vs. Brazos Christian
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Boys BBall\nHome\nLatest schedule: https://alle
  nacademy.teamsnapsites.com/schedule/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1c3160f7cef35debd87a@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20270108T120000
-DTEND;TZID=America/Chicago:20270108T140000
-SUMMARY:Middle School Boys BBall @ Brazos Christian
-LOCATION:Brazos Christian School
-DESCRIPTION:Middle School Boys BBall\nAway\nLatest schedule: https://alle
+DTSTAMP:20261210T212050Z
+LAST-MODIFIED:20261210T212050Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270108T190000
+DTEND;TZID=America/Chicago:20270108T210000
+SUMMARY:Middle School Boys BBall vs. Brazos Christian
+LOCATION:Allen Academy - SEC
+DESCRIPTION:Middle School Boys BBall\nHome\nLatest schedule: https://alle
  nacademy.teamsnapsites.com/schedule/
 STATUS:CONFIRMED
 END:VEVENT
