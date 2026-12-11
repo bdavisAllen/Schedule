@@ -51,59 +51,6 @@ DESCRIPTION:Varsity Boys BBall\nHome\nLatest schedule: https://allenacade
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:8f87ea24463f32caa44b@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-SUMMARY:Varsity Boys BBall: Snook Tournament (Time TBA)
-LOCATION:Snook High School
-DESCRIPTION:Varsity Boys BBall\nAway\nTime to be announced\nLatest schedu
- le: https://allenacademy.teamsnapsites.com/schedule/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8a0a34587bd74c5911c5@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20261210T120000
-DTEND;TZID=America/Chicago:20261210T140000
-SUMMARY:Varsity Boys BBall @ Snook Blue Jays
-LOCATION:Snook High School
-DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
- my.teamsnapsites.com/schedule/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:28be1fc05f217a20c46c@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20261210T154500
-DTEND;TZID=America/Chicago:20261210T174500
-SUMMARY:Varsity Boys BBall @ Dime Box
-LOCATION:Snook High School
-DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
- my.teamsnapsites.com/schedule/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5498a5c061b81bf652dc@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;TZID=America/Chicago:20261210T160000
-DTEND;TZID=America/Chicago:20261210T180000
-SUMMARY:Middle School Soccer vs. St. Joseph
-LOCATION:Allen Academy-Baker Field
-DESCRIPTION:Middle School Soccer\nHome\nLatest schedule: https://allenaca
- demy.teamsnapsites.com/schedule/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:0fbe36d8ba0a3a8cfdb8@allenacademy-rams
 DTSTAMP:20261203T222212Z
 LAST-MODIFIED:20261203T222212Z

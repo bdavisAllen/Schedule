@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:27:10+00:00",
+ "updated": "2026-12-11T01:40:26+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -32,70 +32,6 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 0,
    "digest": "d43a0b83c1bf85e09cf4a2c2b8dfee190a623506"
-  },
-  {
-   "uid": "8f87ea24463f32caa44b@allenacademy-rams",
-   "team": "Varsity Boys BBall",
-   "team_slug": "varsity-boys-bball",
-   "opponent": "Snook Tournament",
-   "side": "away",
-   "title": "Varsity Boys BBall: Snook Tournament",
-   "date": "2026-12-10",
-   "start": null,
-   "end": null,
-   "time_tba": true,
-   "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "61bcde251d3f84bba8f8b82edcdabea6d4c15de2"
-  },
-  {
-   "uid": "8a0a34587bd74c5911c5@allenacademy-rams",
-   "team": "Varsity Boys BBall",
-   "team_slug": "varsity-boys-bball",
-   "opponent": "Snook Blue Jays",
-   "side": "away",
-   "title": "Varsity Boys BBall @ Snook Blue Jays",
-   "date": "2026-12-10",
-   "start": "2026-12-10T12:00:00-06:00",
-   "end": "2026-12-10T14:00:00-06:00",
-   "time_tba": false,
-   "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "8297b2b07efe52b1a5e5d224c7f02c968f09716b"
-  },
-  {
-   "uid": "28be1fc05f217a20c46c@allenacademy-rams",
-   "team": "Varsity Boys BBall",
-   "team_slug": "varsity-boys-bball",
-   "opponent": "Dime Box",
-   "side": "away",
-   "title": "Varsity Boys BBall @ Dime Box",
-   "date": "2026-12-10",
-   "start": "2026-12-10T15:45:00-06:00",
-   "end": "2026-12-10T17:45:00-06:00",
-   "time_tba": false,
-   "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "9011695b6b1900a724a97ce4b046596ca26588ac"
-  },
-  {
-   "uid": "5498a5c061b81bf652dc@allenacademy-rams",
-   "team": "Middle School Soccer",
-   "team_slug": "middle-school-soccer",
-   "opponent": "St. Joseph",
-   "side": "home",
-   "title": "Middle School Soccer vs. St. Joseph",
-   "date": "2026-12-10",
-   "start": "2026-12-10T16:00:00-06:00",
-   "end": "2026-12-10T18:00:00-06:00",
-   "time_tba": false,
-   "location": "Allen Academy-Baker Field",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "829187167feb9b21897086a3e7c3c55bcf8b180d"
   },
   {
    "uid": "0fbe36d8ba0a3a8cfdb8@allenacademy-rams",
