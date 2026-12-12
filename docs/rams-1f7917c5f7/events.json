@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:13:15+00:00",
+ "updated": "2026-12-12T01:37:59+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -48,70 +48,6 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 0,
    "digest": "220a7eecd7b1a28dde8763c8e93856d7e26fb3f6"
-  },
-  {
-   "uid": "5920caca8138fdbbe107@allenacademy-rams",
-   "team": "Varsity Boys BBall",
-   "team_slug": "varsity-boys-bball",
-   "opponent": "Snook Tournament",
-   "side": "away",
-   "title": "Varsity Boys BBall: Snook Tournament",
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_tba": true,
-   "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "842c07a1f95ab37b2b93733054c5a78203230802"
-  },
-  {
-   "uid": "383a63fe53d9843a3452@allenacademy-rams",
-   "team": "Varsity Boys BBall",
-   "team_slug": "varsity-boys-bball",
-   "opponent": "Giddings",
-   "side": "away",
-   "title": "Varsity Boys BBall @ Giddings",
-   "date": "2026-12-11",
-   "start": "2026-12-11T13:15:00-06:00",
-   "end": "2026-12-11T15:15:00-06:00",
-   "time_tba": false,
-   "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "b8aca1284a3a0ff7e60df0acb7293b32119a9431"
-  },
-  {
-   "uid": "af11bc3a46fa7e3fd43c@allenacademy-rams",
-   "team": "Middle School Boys BBall",
-   "team_slug": "middle-school-boys-bball",
-   "opponent": "KOR",
-   "side": "home",
-   "title": "Middle School Boys BBall vs. KOR",
-   "date": "2026-12-11",
-   "start": "2026-12-11T16:00:00-06:00",
-   "end": "2026-12-11T18:00:00-06:00",
-   "time_tba": false,
-   "location": "Sam Rayburn",
-   "modified": "2026-12-04T21:56:14+00:00",
-   "sequence": 2,
-   "digest": "32b059987197fb4c988e7f82e5702d5cecff18fb"
-  },
-  {
-   "uid": "20ea431e3c8378c86494@allenacademy-rams",
-   "team": "Middle School Boys BBall",
-   "team_slug": "middle-school-boys-bball",
-   "opponent": "KOR",
-   "side": "home",
-   "title": "Middle School Boys BBall vs. KOR",
-   "date": "2026-12-11",
-   "start": "2026-12-11T17:00:00-06:00",
-   "end": "2026-12-11T19:00:00-06:00",
-   "time_tba": false,
-   "location": "Sam Rayburn",
-   "modified": "2026-12-04T21:56:14+00:00",
-   "sequence": 2,
-   "digest": "f16ab30eb682858fc64b9a57ca61a6c7a0fee70b"
   },
   {
    "uid": "3a64b2e134f0e66a999d@allenacademy-rams",

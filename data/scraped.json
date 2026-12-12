@@ -1,49 +1,7 @@
 {
-  "scraped_at": "2026-12-11T23:13:15+00:00",
-  "expected": 115,
+  "scraped_at": "2026-12-12T01:37:59+00:00",
+  "expected": 109,
   "rows": [
-    {
-      "home": "Varsity Soccer",
-      "away": "St. Joseph",
-      "when": "THUR 12/10/2026 6:00 PM",
-      "location": "Allen Academy-Baker Field",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
-    },
-    {
-      "home": "Snook Tournament",
-      "away": "Varsity Boys BBall",
-      "when": "FRI 12/11/2026 12:00 AM",
-      "location": "Snook High School",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
-    },
-    {
-      "home": "Giddings",
-      "away": "Varsity Boys BBall",
-      "when": "FRI 12/11/2026 1:15 PM",
-      "location": "Snook High School",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
-    },
-    {
-      "home": "Middle School Boys BBall",
-      "away": "KOR",
-      "when": "FRI 12/11/2026 4:00 PM",
-      "location": "Sam Rayburn",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=80229106"
-    },
-    {
-      "home": "Middle School Boys BBall",
-      "away": "KOR",
-      "when": "FRI 12/11/2026 5:00 PM",
-      "location": "Sam Rayburn",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=80229106"
-    },
-    {
-      "home": "Parents night out",
-      "away": "- Rentals",
-      "when": "FRI 12/11/2026 5:00 PM",
-      "location": "Allen Academy - PAV",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511964"
-    },
     {
       "home": "Snook Tournament",
       "away": "Varsity Boys BBall",
