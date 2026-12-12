@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:37:59+00:00",
+ "updated": "2026-12-12T03:31:30+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -57,13 +57,13 @@
    "side": "away",
    "title": "Varsity Boys BBall: Snook Tournament",
    "date": "2026-12-12",
-   "start": null,
-   "end": null,
-   "time_tba": true,
+   "start": "2026-12-12T11:30:00-06:00",
+   "end": "2026-12-12T15:30:00-06:00",
+   "time_tba": false,
    "location": "Snook High School",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "c36b2a8075c535b5680e4d8dafc2c3f420681ab7"
+   "modified": "2026-12-12T03:31:30+00:00",
+   "sequence": 2,
+   "digest": "259819c10767c9d2548c9c432d8210cfd7d77b45"
   },
   {
    "uid": "fe227442ff8555e2444e@allenacademy-rams",

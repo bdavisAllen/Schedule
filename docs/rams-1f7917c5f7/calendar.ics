@@ -65,16 +65,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3a64b2e134f0e66a999d@allenacademy-rams
-DTSTAMP:20261203T222212Z
-LAST-MODIFIED:20261203T222212Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Varsity Boys BBall: Snook Tournament (Time TBA)
+DTSTAMP:20261212T033130Z
+LAST-MODIFIED:20261212T033130Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261212T113000
+DTEND;TZID=America/Chicago:20261212T153000
+SUMMARY:Varsity Boys BBall: Snook Tournament
 LOCATION:Snook High School
-DESCRIPTION:Varsity Boys BBall\nAway\nTime to be announced\nLatest schedu
- le: https://allenacademy.teamsnapsites.com/schedule/
+DESCRIPTION:Varsity Boys BBall\nAway\nLatest schedule: https://allenacade
+ my.teamsnapsites.com/schedule/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

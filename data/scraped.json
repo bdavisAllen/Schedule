@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-12T01:37:59+00:00",
+  "scraped_at": "2026-12-12T03:31:30+00:00",
   "expected": 109,
   "rows": [
     {
       "home": "Snook Tournament",
       "away": "Varsity Boys BBall",
-      "when": "SAT 12/12/2026 12:00 AM",
+      "when": "SAT 12/12/2026 11:30 AM",
       "location": "Snook High School",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511981"
     },
