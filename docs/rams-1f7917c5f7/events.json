@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:53:57+00:00",
+ "updated": "2026-12-16T15:44:41+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -217,28 +217,12 @@
    "side": "home",
    "title": "Middle School Soccer vs. HCYA",
    "date": "2027-01-11",
-   "start": "2027-01-11T16:00:00-06:00",
-   "end": "2027-01-11T18:00:00-06:00",
-   "time_tba": false,
-   "location": "Allen Academy-Baker Field",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
-   "digest": "728e75b50be7673e443527cd2b94a5d1c951ecf1"
-  },
-  {
-   "uid": "2652868af6aade653a9e@allenacademy-rams",
-   "team": "Middle School Soccer",
-   "team_slug": "middle-school-soccer",
-   "opponent": "HCYA",
-   "side": "home",
-   "title": "Middle School Soccer vs. HCYA",
-   "date": "2027-01-11",
    "start": "2027-01-11T17:00:00-06:00",
    "end": "2027-01-11T19:00:00-06:00",
    "time_tba": false,
    "location": "Allen Academy-Baker Field",
-   "modified": "2026-12-03T22:22:12+00:00",
-   "sequence": 1,
+   "modified": "2026-12-16T15:44:41+00:00",
+   "sequence": 2,
    "digest": "0175d52507c8a448760da413e168e2734d3680e9"
   },
   {

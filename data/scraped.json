@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-16T14:53:57+00:00",
-  "expected": 108,
+  "scraped_at": "2026-12-16T15:44:41+00:00",
+  "expected": 107,
   "rows": [
     {
       "home": "Summit Christian Academy-Cedar Park",
@@ -71,13 +71,6 @@
       "when": "SAT 1/9/2027 12:00 PM",
       "location": "Richards Independent School DIstrict",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511873"
-    },
-    {
-      "home": "Middle School Soccer",
-      "away": "HCYA",
-      "when": "MON 1/11/2027 4:00 PM",
-      "location": "Allen Academy-Baker Field",
-      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
     },
     {
       "home": "Middle School Soccer",
