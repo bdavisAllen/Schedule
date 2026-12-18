@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-18T19:47:12+00:00",
-  "expected": 107,
+  "scraped_at": "2026-12-18T20:40:38+00:00",
+  "expected": 108,
   "rows": [
     {
       "home": "Summit Christian Academy-Cedar Park",
@@ -666,6 +666,13 @@
       "when": "THUR 4/8/2027 3:00 PM",
       "location": "Allen Academy-Baker Field",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Mumford ISD",
+      "away": "Middle School Baseball",
+      "when": "THUR 4/8/2027 6:30 PM",
+      "location": "Pete J. Bienski, Jr. Athletic Complex - Mumford ISD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=80288159"
     },
     {
       "home": "Varsity Baseball",

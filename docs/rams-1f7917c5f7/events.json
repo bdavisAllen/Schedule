@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:47:12+00:00",
+ "updated": "2026-12-18T20:40:38+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -1552,6 +1552,22 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 1,
    "digest": "aee93832fabc8c8dad41a99200b36b76ef6b713f"
+  },
+  {
+   "uid": "1c74f71111e647ba859a@allenacademy-rams",
+   "team": "Middle School Baseball",
+   "team_slug": "middle-school-baseball",
+   "opponent": "Mumford ISD",
+   "side": "away",
+   "title": "Middle School Baseball @ Mumford ISD",
+   "date": "2027-04-08",
+   "start": "2027-04-08T18:30:00-05:00",
+   "end": "2027-04-08T20:30:00-05:00",
+   "time_tba": false,
+   "location": "Pete J. Bienski, Jr. Athletic Complex - Mumford ISD",
+   "modified": "2026-12-18T20:40:38+00:00",
+   "sequence": 0,
+   "digest": "e3cf56a96a8c16a31367e369d224cabdb08e2dc7"
   },
   {
    "uid": "573876680f6ab92f4ba3@allenacademy-rams",
