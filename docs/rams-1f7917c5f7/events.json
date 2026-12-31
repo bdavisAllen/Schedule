@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:42:56+00:00",
+ "updated": "2026-12-31T21:40:44+00:00",
  "events": [
   {
    "uid": "e0afbf1b27fa86f87b38@allenacademy-rams",
@@ -1234,6 +1234,22 @@
    "digest": "6a3febb1e547e006023872fc3e8e1e5c18217e2a"
   },
   {
+   "uid": "40b2f2b9c291fc8febc3@allenacademy-rams",
+   "team": "Golf",
+   "team_slug": "golf",
+   "opponent": "Mini Ram Camp",
+   "side": "home",
+   "title": "Golf: Mini Ram Camp",
+   "date": "2027-03-03",
+   "start": "2027-03-03T15:30:00-06:00",
+   "end": "2027-03-03T21:30:00-06:00",
+   "time_tba": false,
+   "location": "TBD",
+   "modified": "2026-12-31T21:40:44+00:00",
+   "sequence": 0,
+   "digest": "f27f7f8b854e33c1b228aa166639684e0559c76b"
+  },
+  {
    "uid": "6140f33a81b51dc053ee@allenacademy-rams",
    "team": "Varsity Tennis",
    "team_slug": "varsity-tennis",
@@ -1506,6 +1522,22 @@
    "digest": "6fba9088f19af903972fd50158bec4101b33d378"
   },
   {
+   "uid": "37a40d69cdcf937e4837@allenacademy-rams",
+   "team": "HS Track and Field",
+   "team_slug": "hs-track-and-field",
+   "opponent": "Mini Ram Camp",
+   "side": "home",
+   "title": "HS Track and Field: Mini Ram Camp",
+   "date": "2027-04-05",
+   "start": "2027-04-05T15:30:00-05:00",
+   "end": "2027-04-05T20:30:00-05:00",
+   "time_tba": false,
+   "location": "Allen Academy-Baker Field",
+   "modified": "2026-12-31T21:40:44+00:00",
+   "sequence": 0,
+   "digest": "f95296fd80a03dac42c4832c8d4050923ae9b560"
+  },
+  {
    "uid": "d7b18859275878c7a0d2@allenacademy-rams",
    "team": "Varsity Baseball",
    "team_slug": "varsity-baseball",
@@ -1616,6 +1648,22 @@
    "modified": "2026-12-03T22:22:12+00:00",
    "sequence": 1,
    "digest": "8ae963a72ed44272a084217819621660eb19d5ed"
+  },
+  {
+   "uid": "df871d140fb110670d51@allenacademy-rams",
+   "team": "Varsity Tennis",
+   "team_slug": "varsity-tennis",
+   "opponent": "Mini Ram Camp",
+   "side": "home",
+   "title": "Varsity Tennis: Mini Ram Camp",
+   "date": "2027-04-12",
+   "start": "2027-04-12T15:30:00-05:00",
+   "end": "2027-04-12T20:30:00-05:00",
+   "time_tba": false,
+   "location": "TBD",
+   "modified": "2026-12-31T21:40:44+00:00",
+   "sequence": 0,
+   "digest": "5664a6112274e0c9b6855f77ad68681b8c957520"
   },
   {
    "uid": "0194718713753ac9f6d4@allenacademy-rams",

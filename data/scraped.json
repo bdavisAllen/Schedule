@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-31T20:42:56+00:00",
-  "expected": 106,
+  "scraped_at": "2026-12-31T21:40:44+00:00",
+  "expected": 109,
   "rows": [
     {
       "home": "Middle School Soccer",
@@ -514,6 +514,13 @@
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511972"
     },
     {
+      "home": "Golf",
+      "away": "Mini Ram Camp",
+      "when": "WED 3/3/2027 3:30 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
+    },
+    {
       "home": "Missouri City Rec & Tennis",
       "away": "Varsity Tennis",
       "when": "THUR 3/4/2027 8:00 AM",
@@ -633,6 +640,13 @@
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
     },
     {
+      "home": "HS Track and Field",
+      "away": "Mini Ram Camp",
+      "when": "MON 4/5/2027 3:30 PM",
+      "location": "Allen Academy-Baker Field",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
       "home": "Concordia High School-Pflugerville",
       "away": "Varsity Baseball",
       "when": "TUES 4/6/2027 12:00 AM",
@@ -680,6 +694,13 @@
       "when": "MON 4/12/2027 10:00 AM",
       "location": "Allen Academy-Baker Field",
       "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511962"
+    },
+    {
+      "home": "Varsity Tennis",
+      "away": "Mini Ram Camp",
+      "when": "MON 4/12/2027 3:30 PM",
+      "location": "TBD",
+      "location_href": "https://allenacademy.teamsnapsites.com/location/?location_id=77511911"
     },
     {
       "home": "St. Joseph",
